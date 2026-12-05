@@ -25,3 +25,4 @@ status: `new` → `passed to solver` → `fixed DATE` / `no action` / `needs Eri
 - 2026-12-02 · GitHub (vercel[bot]) · info · thread:1a234f0e4aa1b47c · bot comment on the repo PR #53 (site inbox triage): 2 preview deployments skipped as "Ignored" (digidog-homepage and the duplicate digidog-homepage-ugnv), no failure · PR #53 · no action
 - 2026-12-02 · GitHub (vercel[bot]) · info · thread:1a2357cc40bc6033 · bot comment on the repo PR #54 (outreach change): 1 preview deployment skipped as "Ignored", no failure · PR #54 · no action
 - 2026-12-03 · Ahrefs · info · thread:1a23a990125f8d93 · marketing mail: invitation to two live webinars (Ahrefs MCP landing page optimization, GEO audit session on 15 Dec) · — · no action
+- 2026-12-04 · GitHub (vercel[bot]) · info · thread:1a23f3d531c848d3 · bot comment on the repo PR #55 (site inbox triage): 1 preview deployment skipped as "Ignored", no failure · PR #55 · no action
