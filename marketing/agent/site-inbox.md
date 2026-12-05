@@ -26,3 +26,4 @@ status: `new` → `passed to solver` → `fixed DATE` / `no action` / `needs Eri
 - 2026-12-02 · GitHub (vercel[bot]) · info · thread:1a2357cc40bc6033 · bot comment on the repo PR #54 (outreach change): 1 preview deployment skipped as "Ignored", no failure · PR #54 · no action
 - 2026-12-03 · Ahrefs · info · thread:1a23a990125f8d93 · marketing mail: invitation to two live webinars (Ahrefs MCP landing page optimization, GEO audit session on 15 Dec) · — · no action
 - 2026-12-04 · GitHub (vercel[bot]) · info · thread:1a23f3d531c848d3 · bot comment on the repo PR #55 (site inbox triage): 1 preview deployment skipped as "Ignored", no failure · PR #55 · no action
+- 2026-12-05 · Ahrefs · check · crawl analyzed only 1 URL: project limit "Max number of internal pages" reached (site itself fine, robots OK, 200 for Ahrefs UA). Fixed: homepage meta description 180→159 chars (PR #57). Limit change waits for Erik's OK · open
