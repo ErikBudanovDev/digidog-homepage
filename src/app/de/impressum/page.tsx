@@ -12,6 +12,8 @@ export const metadata: Metadata = {
     description: "Impressum der DigiDog LLC gemäß § 5 TMG.",
     url: "/de/impressum",
     locale: "de_DE",
+    type: "website",
+    images: [{ url: "/og-default.jpg", width: 1200, height: 630 }],
   },
 };
 

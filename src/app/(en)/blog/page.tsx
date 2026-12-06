@@ -6,10 +6,11 @@ import { blogPosts } from "@/lib/blog-data";
 import BlogListingClient from "@/app/client-pages/BlogListingClient";
 
 export const metadata: Metadata = {
-  title: "Blog — AI Automation, Web Development & Software Insights",
+  title: "Blog: MCP Guides, AI Agents & Claude for Business",
   description:
-    "Expert articles on AI automation, web development, custom software, and digital strategy for mid-size companies. Practical guides, case studies, and industry insights by Digidog.",
+    "Practical guides on MCP servers, Claude and AI agents for business, with real case studies from our AI integration projects.",
   alternates: { canonical: "/blog", languages: { "en": "/blog", "de": "/de/blog", "x-default": "/blog" } },
+  openGraph: { title: "Blog: MCP Guides, AI Agents & Claude for Business", description: "Practical guides on MCP servers, Claude and AI agents for business, with real case studies from our AI integration projects.", type: "website", url: "/blog", locale: "en_US", images: [{ url: "/og-default.jpg", width: 1200, height: 630 }], },
 };
 
 export default function BlogPage() {

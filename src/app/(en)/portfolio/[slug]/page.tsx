@@ -26,7 +26,10 @@ export async function generateMetadata({
     openGraph: {
       title,
       description,
-      url: `https://digidog.org/portfolio/${slug}`,
+      url: `/portfolio/${slug}`,
+      type: "website",
+      locale: "en_US",
+      images: [{ url: "/og-default.jpg", width: 1200, height: 630 }],
     },
   };
 }

@@ -22,6 +22,7 @@ export const metadata: Metadata = {
     images: [{ url: "/og-default.jpg", width: 1200, height: 630 }],
     locale: "de_DE",
     alternateLocale: ["en_US"],
+    type: "website",
   },
 };
 

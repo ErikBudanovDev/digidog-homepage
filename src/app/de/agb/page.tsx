@@ -12,6 +12,8 @@ export const metadata: Metadata = {
     description: "AGB der DigiDog LLC.",
     url: "/de/agb",
     locale: "de_DE",
+    type: "website",
+    images: [{ url: "/og-default.jpg", width: 1200, height: 630 }],
   },
 };
 
