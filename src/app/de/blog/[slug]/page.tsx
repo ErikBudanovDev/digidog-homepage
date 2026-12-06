@@ -42,6 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: post.metaTitle,
       description: post.metaDescription,
       type: "article",
+      url: `/de/blog/${post.slug}`,
       publishedTime: post.date,
       authors: [post.author],
       images: [{ url: post.image, width: 1200, height: 630 }],

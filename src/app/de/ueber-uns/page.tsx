@@ -19,6 +19,8 @@ export const metadata: Metadata = {
     url: "/de/ueber-uns",
     locale: "de_DE",
     alternateLocale: ["en_US"],
+    type: "website",
+    images: [{ url: "/og-default.jpg", width: 1200, height: 630 }],
   },
 };
 

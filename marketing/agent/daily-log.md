@@ -26,3 +26,7 @@ One entry per morning run: date, data seen, task done, links. Read the last entr
 ## 2026-12-01 (site issues task)
 - Search Console mail 2026-11-29: validation of the 404 fix failed. Re-tested now: /seo-sea-analytics and /de/der-goldrausch-der-ki-ara (with and without trailing slash) redirect to 200 pages; all 65 sitemap URLs and 120 internal links = 200 (normal + Googlebot UA). Nothing broken found from the cloud.
 - **Validation to request** (needs Chrome): Search Console → Pages → "Not found (404)" → note the listed URLs in this log; if any of them still 404, add a redirect; then "Validate fix" again.
+
+## 2026-12-06 (site issues task)
+- Ahrefs audit mail (71 URLs): own crawl of the live site — 65 sitemap pages + 122 internal links all 200, no broken links or redirects now. Fixed incomplete Open Graph tags (~56 pages) and the too-long, off-positioning blog listing descriptions (EN+DE), PR #59.
+- Waits for Erik: Ahrefs project page limit (1-URL crawls); Workspace 2-step verification mail (check in admin.google.com directly).
