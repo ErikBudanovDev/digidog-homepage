@@ -1029,7 +1029,7 @@ Vereinfacht gesagt: Anstatt Screenshots zu machen und zu raten, was auf dem Bild
 
 ## Die Zahlen hinter Playwright MCP
 
-Playwright selbst wurde [am 31. Januar 2020](https://en.wikipedia.org/wiki/Playwright_(software)) als Microsofts Antwort auf Puppeteer veröffentlicht. Bis 2025 hatte das zugrundeliegende Framework [über 75.000 GitHub-Sterne, mehr als 20 Millionen NPM-Downloads insgesamt und über 11.000 Stack-Overflow-Fragen](https://en.wikipedia.org/wiki/Playwright_(software)) angesammelt — und gilt damit als das am schnellsten wachsende moderne Web-Testing-Framework.
+Playwright selbst wurde [am 31. Januar 2020](https://en.wikipedia.org/wiki/Playwright_%28software%29) als Microsofts Antwort auf Puppeteer veröffentlicht. Bis 2025 hatte das zugrundeliegende Framework [über 75.000 GitHub-Sterne, mehr als 20 Millionen NPM-Downloads insgesamt und über 11.000 Stack-Overflow-Fragen](https://en.wikipedia.org/wiki/Playwright_%28software%29) angesammelt — und gilt damit als das am schnellsten wachsende moderne Web-Testing-Framework.
 
 Die MCP-Server-Variante kam später, am [22. März 2025](https://www.pulsemcp.com/servers/microsoft-playwright). Die Adoption verlief ungewöhnlich schnell: Innerhalb von zwölf Monaten überschritt das offizielle \`microsoft/playwright-mcp\` Repository [33.000 GitHub-Sterne und belegt Platz #1 auf PulseMCPs MCP-Server-Leaderboard](https://www.pulsemcp.com/servers/microsoft-playwright) — vor allen anderen MCP-Servern im öffentlichen Register.
 
@@ -1604,7 +1604,7 @@ Andrej Karpathy postete den Begriff "vibe coding" am **2. Februar 2025 um 18:17 
 
 > "There's a new kind of coding I call 'vibe coding', where you fully give in to the vibes, embrace exponentials, and forget that the code even exists."
 
-Der Tweet erreichte innerhalb von zwei Monaten **über vier Millionen Views** ([Quelle: Charly3Pins-Analyse, März 2025](https://charly3pins.dev/blog/vibe-coding-weekend-hack-not-ready/)). Karpathys eigene Beschreibung seiner Arbeitsweise klang fast unbeholfen: "I just see stuff, say stuff, run stuff, and copy paste stuff, and it mostly works."
+Der Tweet erreichte innerhalb von zwei Monaten **über vier Millionen Views** (Quelle: Charly3Pins-Analyse, März 2025). Karpathys eigene Beschreibung seiner Arbeitsweise klang fast unbeholfen: "I just see stuff, say stuff, run stuff, and copy paste stuff, and it mostly works."
 
 Der Begriff blieb hängen, weil er etwas benannte, das schon lange passierte aber noch keinen Namen hatte.
 

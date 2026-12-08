@@ -789,7 +789,7 @@ The server enables actions like navigating to pages, clicking elements, filling 
 
 ## The Numbers Behind Playwright MCP
 
-Playwright itself launched on [January 31, 2020](https://en.wikipedia.org/wiki/Playwright_(software)) as Microsoft's answer to Puppeteer. By 2025 the underlying framework had accumulated [75,000+ GitHub stars, 20+ million all-time NPM downloads, and 11,000+ Stack Overflow questions](https://en.wikipedia.org/wiki/Playwright_(software)) — making it the fastest-growing modern web testing framework.
+Playwright itself launched on [January 31, 2020](https://en.wikipedia.org/wiki/Playwright_%28software%29) as Microsoft's answer to Puppeteer. By 2025 the underlying framework had accumulated [75,000+ GitHub stars, 20+ million all-time NPM downloads, and 11,000+ Stack Overflow questions](https://en.wikipedia.org/wiki/Playwright_%28software%29) — making it the fastest-growing modern web testing framework.
 
 The MCP server wrapper came later, on [March 22, 2025](https://www.pulsemcp.com/servers/microsoft-playwright). Adoption was unusually fast: within twelve months the official \`microsoft/playwright-mcp\` repository [crossed 33,000 GitHub stars and ranked #1 on PulseMCP's MCP server leaderboard](https://www.pulsemcp.com/servers/microsoft-playwright) — ahead of every other MCP server in the public registry.
 
