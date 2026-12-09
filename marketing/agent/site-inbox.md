@@ -37,3 +37,4 @@ status: `new` → `passed to solver` → `fixed DATE` / `no action` / `needs Eri
 - 2026-12-07 · Search Console · info · thread:1a24e3d45287e8ee · Google validated the fix for "Blocked due to access forbidden (403)": 1 page validated as fixed · digidog.org, URLs not in the mail · no action
 - 2026-12-07 · GitHub (vercel[bot]) · info · thread:1a24eb0821146d44 · bot comment on PR #60 (site inbox triage): 1 preview deployment skipped as "Ignored", no failure · PR #60 · no action
 - 2026-12-07 · GitHub (vercel[bot]) · info · thread:1a24f115f3665997 · bot comment on PR #61 (agent weekly review): 1 preview deployment skipped as "Ignored", no failure · PR #61 · no action
+- 2026-12-08 · GitHub (vercel[bot]) · info · thread:1a2542917eaee528 · bot comment on PR #63 (fix 3 broken outbound links): preview deployment of digidog-homepage is building, no failure · PR #63 · no action
