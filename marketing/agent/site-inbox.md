@@ -39,3 +39,4 @@ status: `new` → `passed to solver` → `fixed DATE` / `no action` / `needs Eri
 - 2026-12-07 · GitHub (vercel[bot]) · info · thread:1a24f115f3665997 · bot comment on PR #61 (agent weekly review): 1 preview deployment skipped as "Ignored", no failure · PR #61 · no action
 - 2026-12-08 · GitHub (vercel[bot]) · info · thread:1a2542917eaee528 · bot comment on PR #63 (fix 3 broken outbound links): preview deployment of digidog-homepage is building, no failure · PR #63 · no action
 - 2026-12-09 · GitHub (vercel[bot]) · info · thread:1a258fcc648a21f4 · bot comment on PR #64 (site inbox triage): 1 preview deployment skipped as "Ignored", no failure · PR #64 · no action
+- 2026-12-10 · GitHub (vercel[bot]) · info · thread:1a25e233d57d5cc5 · bot comment on PR #65 (site inbox triage): 1 preview deployment skipped as "Ignored", no failure · PR #65 · no action
