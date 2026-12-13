@@ -30,3 +30,6 @@ One entry per morning run: date, data seen, task done, links. Read the last entr
 ## 2026-12-06 (site issues task)
 - Ahrefs audit mail (71 URLs): own crawl of the live site — 65 sitemap pages + 122 internal links all 200, no broken links or redirects now. Fixed incomplete Open Graph tags (~56 pages) and the too-long, off-positioning blog listing descriptions (EN+DE), PR #59.
 - Waits for Erik: Ahrefs project page limit (1-URL crawls); Workspace 2-step verification mail (check in admin.google.com directly).
+
+## 2026-12-13 (site issues task)
+- Ahrefs audit mail 12-12 (Health 100): 3 posts edited on Dec 8 (link fixes) kept the old dateModified → set `updated` 2026-12-08; sitemap lastmod now uses `updated` for all posts. All 65 sitemap pages 200 for Googlebot. Title/meta changes were our own PRs #57/#59.
