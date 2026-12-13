@@ -1068,6 +1068,7 @@ Playwright MCP uses the browser's accessibility tree — the same structured rep
     tag: "AI Integration",
     category: "ai",
     author: "Erik Budanov",
+    updated: "2026-12-08",
     date: "2026-03-17",
     readTime: "12 min read",
     keywords: ["playwright mcp server", "playwright mcp", "mcp server setup", "playwright browser automation", "playwright mcp guide"],
