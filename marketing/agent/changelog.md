@@ -14,3 +14,13 @@
   - B4 sales analysis: 3/4 — Upwork data reachable (yearly calls, 53-week max; last 12 months freelancer account $68.2k billed, ~95% WordPress/web) ✓; sells vs site ✓; honest gaps ✓; actions ✗ with v1 P3 ("Upwork first") — fixed by proposed P3; B4 criterion should be re-worded to "actions in my channels"
   - B5 request indexing: 1/2 — needs Chrome (GSC) ✗; failure-only report ✓
   - Main blocker: GSC is reachable only through Erik's Chrome; cloud runs fail B1, B2, B5 on data. Fix: connect Search Console to the Ahrefs DigiDog project.
+- 2026-12-14 · weekly review #2 · **proposed, waiting for Erik** (propose_skills still not available in this run, so no approval card; edited SKILL.md sent to Erik as a file). No feedback line marked [applied]. Edits = the 5 from review #1 (P3, P4, P6, P7, P10, all still unapproved) plus:
+  - P9 "after Erik's ok on a text, run every follow-up step without asking; ask only for new texts or new recipients" ← feedback 2026-12-08
+  - "Where things are": cloud runs have no GSC (Ahrefs DigiDog project has no GSC data) → say so, don't estimate ← changelog 2026-12-07 blocker, B1/B2/B5 today
+- 2026-12-14 · benchmarks dry, current skill v1. Scorecard last 7 days: 2 tasks (site inbox 12-13, 12-14), 0 edits, 0 errors (prev. week 2 tasks, 0 edits, 1 error). Total 10/19 (same as 12-07); 11/19 with proposed P3.
+  - B1 traffic report: 1/5 — Ahrefs gsc-performance-history → "No GSC data available"; Ahrefs Web Analytics empty; no Chrome in cloud → no weeks, brand split, goal check (deadline 2026-12-18) or top posts; format ✓
+  - B2 post rewrite: 3/5 — no GSC queries ✗; real cases ✓; FAQ + links ✓; meta title check ✓ (dry found 2 DE titles too long: "Mit KI bauen … | Workshop" 64 chars, "Was ist MCP …" 60 chars → backlog); build ✓ (npm ci + next build pass) but mobile/indexing need Chrome ✗
+  - B3 address change: 2/3 — no question needed ✓; places found (Footer, ImprintPage, ContactPage, contact/page.tsx schema; PortfolioSection mentions Yerevan as client text, leave) ✓; live/curl/mobile not run (dry) –
+  - B4 sales analysis: 3/4 — Upwork reachable (freelancer, client, agency accounts) ✓; sells vs site ✓; honest gaps ✓; actions ✗ under v1 P3 ("Upwork first") → fixed by proposed P3
+  - B5 request indexing: 1/2 — needs Chrome (GSC) ✗; failure-only report ✓
+  - Still main blocker: GSC data only in Erik's Chrome. Fix: connect Search Console in Ahrefs project DigiDog (or make the Monday run require Erik's computer).
