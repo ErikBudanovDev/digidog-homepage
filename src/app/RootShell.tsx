@@ -20,7 +20,7 @@ export function RootShell({ lang, children }: { lang: "en" | "de"; children: Rea
       </head>
       <body>
         {children}
-        <SiteAnalytics />
+        <SiteAnalytics lang={lang} />
         <Analytics />
 
         {/* Calendly widget */}

@@ -170,7 +170,10 @@ export default function PrivacyPage() {
                   Our website uses features of the web analytics service Google Analytics, Mountain View, California. Cookies are used to analyze how users interact with the website. The information generated in this process is transferred to and stored on the provider's server.
                 </p>
                 <p>
-                  You can prevent this by configuring your browser to not store cookies.
+                  Google Analytics stores cookies only after you agree in the cookie banner. Without your consent no analytics cookies are set. You can withdraw your consent at any time by deleting this site's data in your browser; the banner then appears again.
+                </p>
+                <p>
+                  We also use Vercel Web Analytics, a privacy-friendly service of Vercel Inc. that counts page views without cookies and without storing personal data or IP addresses.
                 </p>
                 <p>
                   We have signed a corresponding data processing agreement with the provider.
