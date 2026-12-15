@@ -26,3 +26,6 @@ Daily run: take the top open item, do it fully, mark it [done YYYY-MM-DD + URL].
 9. [ ] Industry page: tours & bookings (Be Original Tours).
 10. [ ] Industry page: e-commerce (jewelry pipeline).
 11. [ ] Later, only with a real case: voice AI receptionist, RAG knowledge base, real estate, finance, legal.
+
+## Content plan from market research (2026-12-15)
+Plan doc: https://claude.ai/artifact/XfJk6oymqZewYCjrFb8NKL — waits for Erik's ok. Order: fix GA4 (engagement time, key events, bots) → article PDF/orders into ERP → ROI calculator → 24h-reply test on 30 firms → results article → why agents fail → n8n/Make page. No new MCP setup guides.
