@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: d.metaTitle,
     description: d.metaDescription,
-    alternates: { canonical: d.path, languages: { en, de, "x-default": en } },
+    alternates: { canonical: d.path, ...(en && de ? { languages: { en, de, "x-default": en } } : {}) },
     openGraph: { title: d.metaTitle, description: d.metaDescription, type: "website", url: d.path, images: [{ url: "/og-default.jpg", width: 1200, height: 630 }] },
     twitter: { card: "summary_large_image", title: d.metaTitle, description: d.metaDescription },
   };

@@ -128,6 +128,13 @@ export default function NicheLanding({ data }: { data: Landing }) {
             <h2 className="text-white text-[28px] md:text-[38px] leading-[1.2] mb-4" style={{ fontFamily: fonts.heading, fontWeight: 700 }}>{data.closingTitle}</h2>
             <p className="text-[17px] leading-[1.65] mb-7" style={{ fontFamily: fonts.body, color: colors.textSlateLighter }}>{data.closingText}</p>
             <PrimaryButton onClick={openBookingModal} className="w-full sm:w-auto">{data.cta}</PrimaryButton>
+            {data.lang === "en" && (
+              <p className="mt-5 text-[15px]" style={{ fontFamily: fonts.body }}>
+                <a href="/tools/automation-calculator" className="inline-flex items-center gap-1 text-sky-300 hover:text-sky-200 underline">
+                  Or check first: is this process worth automating? <ArrowRight size={15} />
+                </a>
+              </p>
+            )}
           </div>
         </SectionContainer>
       </section>
