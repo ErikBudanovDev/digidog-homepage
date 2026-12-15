@@ -34,6 +34,96 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "why-ai-agents-fail-in-business",
+    title: "Why AI Agents Fail in Real Business Work (and How We Build Them So They Don't)",
+    metaTitle: "Why AI Agents Fail in Business — and How to Build Ones That Work",
+    metaDescription: "Most AI agent projects stall after the demo. Four reasons they fail in real work, and the way we build agents: process first, AI only for reading and sorting, a person on the approval.",
+    excerpt: "Most AI agent projects look great in the demo and stall in real work. Here are the four reasons we see, and how we build agents that keep running.",
+    image: "/images/blog/covers/ai-ops.webp",
+    tag: "AI agents · Implementation",
+    category: "ai",
+    author: "Erik Budanov",
+    date: "2026-12-15",
+    readTime: "7 min read",
+    keywords: ["why AI agents fail", "AI agent implementation", "AI agents in business", "AI automation failure", "human in the loop", "AI agent for small business"],
+    faqs: [
+      { question: "Why do most AI agent projects fail?", answer: "Usually not because of the model. They fail because the process behind them is unclear, the data is scattered, the agent is given decisions it should not make alone, and nobody planned what happens when it is wrong." },
+      { question: "Should an AI agent act without a human?", answer: "For reading, sorting and drafting, yes. For anything that goes to a customer, moves money or writes into your ERP, a person should approve. That keeps mistakes cheap and visible." },
+      { question: "How do you start an AI agent project with low risk?", answer: "Pick one repetitive process, write the steps down, start with read-only access, measure the result for two to three weeks, and only then give the agent write access or a second process." },
+    ],
+    content: `
+**Short answer:** AI agents rarely fail because the model is weak. They fail because they are put on top of an unclear process, given decisions they should not make alone, and left without a plan for when they are wrong. We build the process first, use AI only for reading, sorting and drafting, and keep a person on every action that matters.
+
+## The numbers behind the doubt
+
+Two figures come up in almost every conversation we have with managing directors:
+
+- In MIT's 2025 study of enterprise AI, only about 5% of AI pilots led to fast revenue growth; most stalled without measurable effect on profit. The authors blame poor integration into daily work, not the quality of the models ([Fortune on MIT NANDA, Aug 2025](https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/)).
+- Gartner expects over 40% of agentic AI projects to be cancelled by the end of 2027, because of rising costs, unclear business value or weak risk controls ([Gartner, June 2025](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)).
+
+Both point the same way: the problem is how agents are put into the work, not the AI itself.
+
+## Four reasons agents break in real work
+
+### 1. The process is not written down
+
+If the honest answer to "how do you handle this request?" is "it depends", the agent has nothing solid to follow. It will guess, and every guess looks confident. An agent on top of an unclear process does not fix it; it makes the confusion faster.
+
+### 2. The data has no single source
+
+Prices live in one sheet, customer agreements in emails, exceptions in someone's head. The agent reads one of them and acts on it. Before any agent, there has to be one place the data can be trusted: the ERP, the CRM or one shared sheet.
+
+### 3. The agent makes decisions it should not make alone
+
+Normal software fails loudly: it stops and shows an error. A language model fails quietly: it fills in a wrong discount or a customer number that looks right. When such an agent sends emails or writes into the ERP on its own, the mistake is found weeks later, by the customer.
+
+### 4. Nobody planned for the bad day
+
+What happens when the agent is unsure, the API is down or a new document type arrives? If the answer is "we'll see", the first bad day ends the project.
+
+## How we build agents instead
+
+**The process first, AI second.** We write the steps down with the person who does the work today. The workflow, the rules and the checks are normal software. AI is used only where a person was reading or sorting: understanding an email, pulling fields out of a PDF, drafting a reply.
+
+**Rules check everything AI produces.** Does the customer exist? Does the article number match the price list? Is the date possible? These checks are fixed rules, not AI, so they behave the same way every time.
+
+**A person approves what matters.** Replies to customers, entries in the ERP, anything with money: the agent prepares, a person approves with one click. Fields the agent is unsure about are marked.
+
+**Read-only first.** In the first weeks the agent only reads and reports. Write access comes after the results have been checked on real cases.
+
+**A plan for failure.** Every run is logged. When something fails, a named person gets an alert and the work goes back to manual the same day.
+
+## A simple test before you start
+
+Answer four questions about the process you want to automate:
+
+1. Can someone write the steps down on one page?
+2. Is there one source of data you trust?
+3. Has the process stayed the same for the last year?
+4. If the automation stops, can a person take over the same day?
+
+If one of the answers is no, fix that first. Our [free calculator](/tools/automation-calculator) asks these four questions and adds the yearly cost of the manual work.
+
+## Where this works for us
+
+- Our own company runs on AI agents instead of more than 12 separate tools; tool costs went from $1,200 to $210 a month. [See the system](/portfolio/digidog-ai-operations-system).
+- For a jewelry brand, a Make automation reads customer emails and prepares the first sketch; about 70% of the time was saved. [See the case](/portfolio/ai-jewelry-sketch).
+- For order entry, see how the same pattern works step by step: [PDF orders into your ERP without retyping](/blog/pdf-orders-into-erp-without-retyping).
+
+## Talk it through
+
+In a **free 30-minute intro call** you show us one process. We tell you plainly whether an agent fits, what it should do, and what it should not.
+
+**[Book a free intro call →](https://calendly.com/erik-budanov/beratungsgespraech)**
+
+## Sources
+
+- [Fortune: MIT report — 95% of generative AI pilots at companies are failing (Aug 18, 2025)](https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/)
+- [Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (June 25, 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)
+
+    `,
+  },
+  {
     slug: "pdf-orders-into-erp-without-retyping",
     title: "PDF Orders Into Your ERP Without Retyping: How an AI Agent Does It",
     metaTitle: "PDF Orders Into ERP Without Retyping | AI Order Entry",

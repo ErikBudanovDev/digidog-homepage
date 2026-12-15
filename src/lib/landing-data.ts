@@ -6,7 +6,7 @@ export type Landing = {
   lang: "en" | "de";
   slug: string;
   path: string;
-  alt: string; // path of the other language
+  alt?: string; // path of the other language (omit for single-language pages)
   metaTitle: string;
   metaDescription: string;
   eyebrow: string;
@@ -31,6 +31,65 @@ export type Landing = {
 };
 
 export const landings: Landing[] = [
+  {
+    key: "n8n-make-automation",
+    lang: "en",
+    slug: "n8n-make-automation",
+    path: "/for/n8n-make-automation",
+    metaTitle: "n8n & Make AI Automation for Your Business",
+    metaDescription:
+      "AI automations built in n8n and Make: emails, forms and documents read by AI, checked by rules and approved by your team. Real cases. Free 30-minute intro call.",
+    eyebrow: "n8n · Make · AI agents",
+    h1: "AI automations in n8n and Make that your team can trust",
+    sub: "Emails, forms and PDFs come in, someone reads them and copies the data into another system. We build the workflow in n8n or Make, add AI only where reading or sorting is needed, and keep a person on the approval. You own the workflow and can see every step.",
+    cta: "Book a free intro call",
+    cta2: "Send a message",
+    ctaNote: "30 minutes · one real process · honest yes or no",
+    jobsTitle: "What we automate",
+    jobs: [
+      { title: "Emails into structured data", text: "AI reads incoming requests, pulls out names, products, dates and wishes, and creates the record in your CRM, sheet or booking system." },
+      { title: "Documents into your systems", text: "Orders, invoices and delivery notes from PDF are read, checked against your data and prepared for entry. A person approves." },
+      { title: "Requests sorted and routed", text: "Each request is classified by topic, location and urgency and goes to the right person with a draft reply." },
+      { title: "Reports without copy and paste", text: "Data from several tools is collected on a schedule and sent as a short summary in plain language." },
+    ],
+    caseTitle: "Work we can show",
+    cases: [
+      {
+        tag: "Jewelry business · Make",
+        title: "Customer emails turned into first sketches",
+        text: "The team spent 5–10 hours a day turning email requests into sketches. A Make automation now reads each email, extracts the requirements and generates the first sketch. Built in 6 hours.",
+        metric: "~70%",
+        metricLabel: "of the time saved",
+        href: "/portfolio/ai-jewelry-sketch",
+        link: "See the case",
+      },
+      {
+        tag: "Be Original Tours · Make + Python",
+        title: "Bookings, guides and payments in one system",
+        text: "Booking data is pulled from emails automatically; guide schedules and payments sit in one dashboard. Managers ask questions instead of opening reports.",
+        href: "/portfolio/beoriginaltours-operations",
+        link: "See the case",
+      },
+    ],
+    stepsTitle: "How we start",
+    steps: [
+      { tag: "Free · 30 min", title: "Intro call", text: "You show us one process. We tell you plainly whether n8n, Make, a small script or no automation at all is the right answer." },
+      { tag: "Fixed price · 2–3 weeks", title: "Pilot workflow", text: "One workflow on your real data, with logging, alerts and a manual fallback. You decide on more after you have seen it work." },
+      { tag: "Monthly", title: "Run and improve", text: "We watch the runs, handle new edge cases and add the next workflow when the first one pays off." },
+    ],
+    systemsTitle: "Tools we work with",
+    systems: ["n8n (cloud or self-hosted)", "Make", "Claude", "ChatGPT", "Local models", "HubSpot", "Google Workspace", "Email", "PDF documents", "Webhooks & APIs"],
+    systemsNote: "Not sure if n8n or Make fits? n8n can run on your own server and bills per workflow run; Make is quicker to start. We pick with you in the intro call.",
+    faqTitle: "Questions we get",
+    faqs: [
+      { q: "n8n or Make: which one should we use?", a: "Make is faster to start and easy for your team to read. n8n can run on your own server, which helps when data must stay in-house or when volumes grow. We recommend one in the intro call based on your data and volume." },
+      { q: "Does the AI act on its own?", a: "No. Rules and the workflow decide what happens; AI only reads, sorts and drafts. Anything that goes to a customer or into your ERP is approved by a person." },
+      { q: "Who owns the workflow?", a: "You do. It runs in your n8n or Make account, and we document every step so your team or another developer can take it over." },
+      { q: "What if a run fails?", a: "Every workflow sends an alert on failure and has a manual fallback, so the work never gets stuck silently." },
+    ],
+    closingTitle: "Show us one process. We'll tell you if it's worth automating.",
+    closingText: "30 minutes with Erik, the founder. You get a clear answer on what to automate first, and what to leave as it is.",
+  },
   {
     key: "dental-clinics",
     lang: "en",
