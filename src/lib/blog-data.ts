@@ -34,6 +34,88 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "pdf-orders-into-erp-without-retyping",
+    title: "PDF Orders Into Your ERP Without Retyping: How an AI Agent Does It",
+    metaTitle: "PDF Orders Into ERP Without Retyping | AI Order Entry",
+    metaDescription: "Purchase orders and invoices arrive as PDF and someone types them into the ERP. How an AI agent reads them, checks them against your data and leaves the approval to a person.",
+    excerpt: "Orders and invoices arrive as PDF, and someone types them into the ERP. Here is how an AI agent takes over the typing while your team keeps the final check.",
+    image: "/images/blog/covers/agent-desk.webp",
+    tag: "AI agents · Order processing",
+    category: "ai",
+    author: "Erik Budanov",
+    date: "2026-12-15",
+    readTime: "6 min read",
+    keywords: ["PDF to ERP automation", "automate order entry", "AI order processing", "manual data entry automation", "purchase order automation", "AI agent for manufacturing"],
+    faqs: [
+      { question: "Can an AI agent enter PDF orders into an ERP?", answer: "Yes. The agent reads the PDF or email, extracts customer, article numbers, quantities, prices and dates, checks them against your ERP data and prepares the entry. A person approves it before it is written to the ERP." },
+      { question: "Does the agent write into the ERP on its own?", answer: "Not in our setups. The agent prepares the entry and marks every field it is unsure about. Your team approves, and only then is the order written to the ERP." },
+      { question: "Which ERP systems does this work with?", answer: "Any ERP with an API or a file import, for example SAP, Microsoft Dynamics or a sector ERP. If the system has neither, the first step is to check what interface is possible." },
+      { question: "When is order entry not worth automating?", answer: "When you receive only a few documents a day, when the process changed in the last year, or when your main customers already send orders through EDI. Calculate hours per week times internal hourly cost times 52 before you decide." },
+    ],
+    content: `
+**Short answer:** an AI agent can read purchase orders, delivery notes and invoices from PDF or email, check every field against your ERP data and prepare the entry. A person approves it, and only then is it written to the ERP. The typing goes away; the control stays with your team.
+
+## Where the hours go
+
+In most mid-size industrial companies, orders still arrive the same way: a PDF attached to an email. Someone in the back office opens it, reads the customer number, the article numbers, quantities, prices and delivery dates, and types them into the ERP. The same happens with delivery notes and supplier invoices.
+
+Nothing about this work is difficult. It is slow, it has to be done every day, and a typing mistake in an article number or a quantity becomes a wrong delivery two weeks later.
+
+## Why "we check it by eye" is not a control
+
+Most teams catch typing mistakes by looking over the entry once more. A study on data entry methods found that checking by eye was not significantly better than not checking at all. Entering the data twice and comparing was far more accurate, but nobody has time to type every order twice ([Barchard & Pace, 2011](https://doi.org/10.1016/j.chb.2011.04.004)).
+
+That is the opening for an agent: it does the first entry, and your person does the second look with the original next to it.
+
+## How the agent works, step by step
+
+1. **It watches the inbox.** Orders that arrive by email or through a form are picked up as they come in.
+2. **It reads the document.** Customer, order number, article numbers, quantities, prices, delivery date and address are pulled out of the PDF.
+3. **Rules check every field against your ERP.** Does this customer exist? Does the article number exist? Does the price match the price list? Is the delivery date possible? These checks are fixed rules, not AI.
+4. **A person approves.** Your colleague sees the original PDF next to the prepared entry. Fields the agent is unsure about are marked. One click approves, or the field is corrected.
+5. **The order is written to the ERP** through the API or an import file, and every step is logged.
+
+The order matters. The process and the rules come first; AI does only the reading. This is what keeps the result predictable: AI is good at reading a messy PDF, and bad at deciding on its own what should happen to your order book.
+
+## What we need from you to build it
+
+- 30 to 50 real documents from the last months, including the ugly ones
+- Access to the ERP interface (API or import), in a test environment first
+- One person who knows the exceptions: the customer who always writes old article numbers, the supplier whose invoices have two pages
+
+## When you should not automate this
+
+Automation is not always the right answer. Leave the process as it is if:
+
+- **You receive only a few documents a day.** The saving will not pay for the build.
+- **The process changed in the last year.** Fix and settle the process first; automating a moving target is expensive.
+- **Your main customers can send orders through EDI.** That is the better solution for them. The agent is for everyone else.
+
+A quick check: hours per week spent on typing × internal hourly cost × 52. As an example, 10 hours a week at €35 is €18,200 a year. Put in your own numbers. If the result is small, a better spreadsheet may be enough.
+
+## What we have built so far
+
+We have not yet built order entry for an ERP in a manufacturing company, and we say so. The same pattern (read the document, check it, let a person approve) runs in systems we built:
+
+- For a jewelry brand, an automation in Make reads customer emails, extracts the requirements and prepares the first sketch. About 70% of the time was saved. [See the case](/portfolio/ai-jewelry-sketch).
+- For a multi-branch company, we connected HubSpot CRM to their specialist software through its API. [See the case](/portfolio/hubspot-dental-crm).
+- Our own company runs on AI agents instead of more than 12 separate tools. [See the system](/portfolio/digidog-ai-operations-system).
+
+That is why we start small: one document type, a fixed-price pilot of 2 to 3 weeks, on your real documents.
+
+## Show us one document flow
+
+In a **free 30-minute intro call** you show us how one order travels from the inbox into your ERP. We tell you plainly whether an agent fits, and what it should not do.
+
+**[See how we work with industrial companies →](/for/industrial-companies)**
+
+## Sources
+
+- [Barchard, K. A., & Pace, L. A. (2011). Preventing human error: The impact of data entry methods on data accuracy and statistical results. Computers in Human Behavior, 27(5)](https://doi.org/10.1016/j.chb.2011.04.004)
+
+    `,
+  },
+  {
     slug: "google-ads-mcp-server-claude",
     title: "Google Ads MCP Server: Connect Claude to Google Ads and GA4 (Real Case)",
     metaTitle: "Google Ads MCP Server for Claude: Setup + Real Case",
@@ -555,27 +637,17 @@ At Digidog, we've helped companies in this bracket automate invoice processing, 
 ### 1. Lead Qualification & CRM Updates
 Your sales team spends hours manually scoring leads and updating CRM fields. An AI workflow can qualify inbound leads in seconds, enrich them with company data, score them based on your ideal customer profile, and route them to the right rep — all before your morning coffee.
 
-**Typical savings:** 15-20 hours/week for a 5-person sales team.
-
 ### 2. Invoice Processing & Data Entry
 Every invoice that arrives as a PDF, email attachment, or scan needs to be extracted, validated, matched to a PO, and entered into your accounting system. AI can handle most of this automatically, and unclear cases go to a person for review.
-
-**Typical savings:** 80% reduction in processing time.
 
 ### 3. Support Ticket Triage
 Instead of a human reading every support ticket to decide where it goes, AI classifies by urgency, department, and topic — then routes automatically. Complex tickets get escalated; simple ones get auto-responded.
 
-**Typical savings:** 40% reduction in first-response time.
-
 ### 4. Meeting Summaries & Action Items
 Every meeting generates notes, action items, and follow-ups. AI listens (or reads transcripts), extracts decisions and tasks, and pushes them directly to your project management tool.
 
-**Typical savings:** 5 hours/week per manager.
-
 ### 5. Report Generation
 Weekly reports, monthly dashboards, quarterly reviews — all pulling from multiple data sources. AI compiles, formats, and distributes them automatically.
-
-**Typical savings:** 8-12 hours/month per department.
 
 ## How to Calculate Your AI Automation ROI
 
@@ -583,7 +655,7 @@ The formula is straightforward:
 
 **Monthly ROI = (Hours Saved × Average Hourly Cost) − AI System Monthly Cost**
 
-For a company spending €5,000/month on tasks that AI can handle, with an implementation cost of €15,000 and monthly maintenance of €500, the payback period is typically 3-4 months.
+An example with round numbers: a company spends €5,000 a month on tasks AI can take over. The build costs €15,000 and maintenance €500 a month. The saving is €4,500 a month, so the build is paid back after a little more than three months. Put in your own numbers.
 
 ## Implementation Roadmap: 4 Phases
 
@@ -609,7 +681,7 @@ Ready to see how much time your team could save? See our [AI Integration service
     tag: "AI Automation",
     category: "ai",
     author: "Erik Budanov",
-    updated: "2026-11-12",
+    updated: "2026-12-15",
     date: "2026-03-10",
     readTime: "8 min read",
     keywords: ["ai automation agency", "ai automation for business", "ai workflow automation", "business process automation"],
