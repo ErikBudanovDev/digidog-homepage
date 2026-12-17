@@ -1,14 +1,28 @@
 # Outreach target profile
 
 Single source for the Researcher and Writer agents. Edited only by the marketing manager chat on Erik's instruction.
-Last change: 2026-11-26 — Erik removed clinics ("very difficult clients") and set the target below.
+Last change: 2026-12-17 — Erik asked for a campaign for mid-size and larger companies and for a Head agent that approves the daily work (see `RULES.md`). Before: 2026-11-26 — Erik removed clinics ("very difficult clients").
 
 ## Who we look for
 
-- **Industry and energy companies, mid-size: 50–500 employees.** Check the size on the LinkedIn company page or the imprint. Outside the range = no lead.
+Two segments. Write the segment into `notes` as `segment: A` or `segment: B`.
+
+### Segment A: mid-size, 50–500 employees (6 of 10 leads a day)
+
+- **Industry and energy companies.** Check the size on the LinkedIn company page or the imprint and write the number and its source in `notes`. Outside the range = not segment A.
 - **Owner-led or CEO-led**, where the CEO still takes part in daily processes. Signs: founder or family name in the company name or management, one or two managing directors, the CEO named as contact for sales or service.
 - **Person to contact, in this order:** CEO / Geschäftsführer / Inhaber / Managing Director / owner; if not reachable: COO, head of operations, kaufmännischer Leiter, head of sales or service.
-- **Not a target:** clinics, medical and dental practices, hospitals; corporations and their subsidiaries with more than 500 people; public authorities; one-person firms.
+
+### Segment B: larger, 500–5,000 employees (4 of 10 leads a day)
+
+- **Industry, energy and technical services companies**, also a business unit or country company of a group, if the unit itself has 500–5,000 people and its own management.
+- **Person to contact: the head of the one department that owns the process in the finding**, not the CEO. Roles: Head of Customer Service / Leiter Kundenservice, Head of Service / Serviceleiter, Head of Order Management / Leiter Auftragsabwicklung or Innendienst, Head of Operations / COO, Head of After-Sales, Head of Spare Parts. Not IT, not purchasing in the first contact.
+- **The finding is about this department's process** (how service requests, orders, spare-parts enquiries or documents reach them and are handled).
+- **Offer for segment B:** after the free 30-minute call, a fixed-price pilot of 2–3 weeks on one process in one department.
+
+### Not a target
+
+Clinics, medical and dental practices, hospitals; companies and groups with more than 5,000 people; public authorities; one-person firms.
 
 ## Niche of the week (by date)
 
@@ -16,9 +30,12 @@ Last change: 2026-11-26 — Erik removed clinics ("very difficult clients") and 
 |---|---|---|
 | until Dec 4, 2026 | Energy and electrical | electrical engineering and installation firms (Elektrotechnik, Elektroanlagenbau), solar / PV and energy-project companies, energy service providers, small municipal utilities, makers of electrical equipment and switchgear |
 | Dec 7–11 | Machinery and equipment | machine and plant builders (Maschinenbau, Anlagenbau), precision engineering, industrial equipment makers |
-| Dec 14–18 | Industrial services and technical trade | maintenance and service companies, measurement and testing technology, technical wholesalers and distributors |
-| Dec 21 – Jan 3 | No new leads (holidays) | Researcher: report that and stop |
-| from Jan 4, 2027 | The niche above with the best reply rate | decided in the Friday review |
+| Dec 14–22 | Industrial services and technical trade | maintenance and service companies, measurement and testing technology, technical wholesalers and distributors |
+| Dec 23 – Jan 4 | No sending (holidays), see `RULES.md` | Researcher and Writer rest Dec 24 – Jan 3 |
+| Jan 5–8, 2027 | Energy and electrical | as above |
+| from Jan 11, 2027 | One niche a week, the Head picks it by reply rate | energy and electrical, machinery and equipment, industrial services |
+
+**Daily number (Erik, 2026-12-17): 10 new LinkedIn leads each working day, 6 in segment A and 4 in segment B.** No new email leads until Erik decides the email channel (separate mailbox and postal address).
 
 Regions and channels stay as before: LinkedIn for Germany, Austria, Switzerland and the UK; email only for the USA and UK limited companies.
 
@@ -50,7 +67,7 @@ What we would build for a shared enquiry inbox: the inbox or form is connected t
 German wording: "kostenloses Erstgespräch, 30 Minuten".
 
 - First LinkedIn note in DACH and the UK: finding + one question only. No offer, no link, no "AI", no "DigiDog".
-- **LinkedIn without Premium (Erik, 2026-12-02):** the 5 notes a month are used up, so connection requests go WITHOUT a note. The note text (finding + question, max 200 characters) is saved in `draft_text` and sent as the first message only after the person accepts. Up to 10 requests a day, each batch only after Erik's "ок".
+- **LinkedIn without Premium (Erik, 2026-12-02):** the 5 notes a month are used up, so connection requests go WITHOUT a note. The message text (finding + question, max 300 characters) is saved in `draft_text` and sent as the first message only after the person accepts. Up to 10 requests a day. **Since 2026-12-17 the Head agent approves the daily batch, the first message and the one follow-up (rules in `RULES.md`); Erik approves answers to people who replied and anything new.**
 - The finding in the note must be re-checked on the company's page on the day of sending. Do not turn a list of named offices or products into a count unless the page shows exactly that count.
 - The intro call is offered after the person answers, or in the day-3 follow-up.
 - Email (USA, UK): finding, one line with a matching case, one question. The intro call may be named in the follow-up.
