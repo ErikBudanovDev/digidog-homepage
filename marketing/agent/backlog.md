@@ -29,3 +29,6 @@ Daily run: take the top open item, do it fully, mark it [done YYYY-MM-DD + URL].
 
 ## Content plan from market research (2026-12-15)
 Plan doc: https://claude.ai/artifact/XfJk6oymqZewYCjrFb8NKL — waits for Erik's ok. Order: fix GA4 (engagement time, key events, bots) → article PDF/orders into ERP → ROI calculator → 24h-reply test on 30 firms → results article → why agents fail → n8n/Make page. No new MCP setup guides.
+
+## Campaign for mid-size and larger companies (2026-12-17)
+Plan doc: https://claude.ai/artifact/UjpxpyS4vjJJ1Kjk4a9KBT — waits for Erik's ok. Segments: A 50–500 owner-led; B 500–5,000 via department heads (no corporations). 10 contacts per working day from 2027-01-05 for 8 weeks; goals 400 contacts / 10 replies / 4 calls / 1 pilot. State on 12-17: 68 leads, 14 LinkedIn sent, 4 accepted, 0 replies, 53 drafts unsent, Researcher added 1 lead since 11-30, daily marketing run disabled since 11-28. New pages: department pilot, Claude for teams (safe rollout), data handling; DE versions of calculator and PDF→ERP post.
