@@ -9,7 +9,7 @@ Erik's instruction, 2026-12-17: the agents work every day; one agent (the Head) 
 
 | Time | Agent | Job | Sends to real people? |
 |---|---|---|---|
-| 10:22 | Researcher | finds 10 new companies with a verifiable finding | no |
+| 10:22 and 14:12 | Researcher | finds 10 new companies with a verifiable finding in each run, 20 a day (Erik, 2026-12-17) | no |
 | 11:47 | Writer | writes the first message and the follow-up for every new lead | no |
 | 12:53 | Head | checks every draft, approves or returns it, picks today's batch, sets tomorrow's tasks | no |
 | 13:38 | Sender | sends only what the Head approved today, on LinkedIn | yes, LinkedIn only |
@@ -47,7 +47,7 @@ In doubt the Head returns the draft. A day without sends is better than a wrong 
 
 ## What the Head may approve alone
 
-- Up to **10 connection requests a working day**, without a note.
+- Up to **15 connection requests a working day**, without a note. Not more: LinkedIn limits invitations per week (about 100), and a restricted profile stops the whole campaign. The best 15 of the day go out; the rest wait for the next day.
 - The **first message** to a person who accepted, once.
 - **One follow-up**, 3 or more working days after the first message, if there is no answer. After that no more messages to this person.
 
