@@ -7,13 +7,13 @@ Last change: 2026-12-17 — Erik asked for a campaign for mid-size and larger co
 
 Two segments. Write the segment into `notes` as `segment: A` or `segment: B`.
 
-### Segment A: mid-size, 50–500 employees (6 of 10 leads a day)
+### Segment A: mid-size, 50–500 employees (6 of every 10 leads)
 
 - **Industry and energy companies.** Check the size on the LinkedIn company page or the imprint and write the number and its source in `notes`. Outside the range = not segment A.
 - **Owner-led or CEO-led**, where the CEO still takes part in daily processes. Signs: founder or family name in the company name or management, one or two managing directors, the CEO named as contact for sales or service.
 - **Person to contact, in this order:** CEO / Geschäftsführer / Inhaber / Managing Director / owner; if not reachable: COO, head of operations, kaufmännischer Leiter, head of sales or service.
 
-### Segment B: larger, 500–5,000 employees (4 of 10 leads a day)
+### Segment B: larger, 500–5,000 employees (4 of every 10 leads)
 
 - **Industry, energy and technical services companies**, also a business unit or country company of a group, if the unit itself has 500–5,000 people and its own management.
 - **Person to contact: the head of the one department that owns the process in the finding**, not the CEO. Roles: Head of Customer Service / Leiter Kundenservice, Head of Service / Serviceleiter, Head of Order Management / Leiter Auftragsabwicklung or Innendienst, Head of Operations / COO, Head of After-Sales, Head of Spare Parts. Not IT, not purchasing in the first contact.
@@ -35,7 +35,7 @@ Clinics, medical and dental practices, hospitals; companies and groups with more
 | Jan 5–8, 2027 | Energy and electrical | as above |
 | from Jan 11, 2027 | One niche a week, the Head picks it by reply rate | energy and electrical, machinery and equipment, industrial services |
 
-**Daily number (Erik, 2026-12-17): 10 new LinkedIn leads each working day, 6 in segment A and 4 in segment B.** No new email leads until Erik decides the email channel (separate mailbox and postal address).
+**Daily number (Erik, 2026-12-17): 20 new LinkedIn leads each working day, in two Researcher runs of 10 (6 in segment A and 4 in segment B each).** We look at the results and raise the number later. No new email leads until Erik decides the email channel (separate mailbox and postal address).
 
 Regions and channels stay as before: LinkedIn for Germany, Austria, Switzerland and the UK; email only for the USA and UK limited companies.
 
@@ -67,7 +67,7 @@ What we would build for a shared enquiry inbox: the inbox or form is connected t
 German wording: "kostenloses Erstgespräch, 30 Minuten".
 
 - First LinkedIn note in DACH and the UK: finding + one question only. No offer, no link, no "AI", no "DigiDog".
-- **LinkedIn without Premium (Erik, 2026-12-02):** the 5 notes a month are used up, so connection requests go WITHOUT a note. The message text (finding + question, max 300 characters) is saved in `draft_text` and sent as the first message only after the person accepts. Up to 10 requests a day. **Since 2026-12-17 the Head agent approves the daily batch, the first message and the one follow-up (rules in `RULES.md`); Erik approves answers to people who replied and anything new.**
+- **LinkedIn without Premium (Erik, 2026-12-02):** the 5 notes a month are used up, so connection requests go WITHOUT a note. The message text (finding + question, max 300 characters) is saved in `draft_text` and sent as the first message only after the person accepts. Up to 15 requests a day. **Since 2026-12-17 the Head agent approves the daily batch, the first message and the one follow-up (rules in `RULES.md`); Erik approves answers to people who replied and anything new.**
 - The finding in the note must be re-checked on the company's page on the day of sending. Do not turn a list of named offices or products into a count unless the page shows exactly that count.
 - The intro call is offered after the person answers, or in the day-3 follow-up.
 - Email (USA, UK): finding, one line with a matching case, one question. The intro call may be named in the follow-up.
