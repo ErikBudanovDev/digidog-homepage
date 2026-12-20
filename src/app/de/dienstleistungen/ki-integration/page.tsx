@@ -31,7 +31,6 @@ const serviceSchema = {
   "@type": "Service",
   name: "KI-Integration & KI-Agenten für Unternehmen",
   serviceType: "KI-Beratung und KI-Integration",
-  inLanguage: "de",
   url: "https://digidog.org/de/dienstleistungen/ki-integration",
   provider: { "@id": "https://digidog.org/#org" },
   description: "Claude, KI-Agenten und MCP, verbunden mit CRM, E-Mail, Buchungen und Analytics. Kostenloser KI-Prozess-Check, Pilot zum Festpreis in 2 bis 3 Wochen.",

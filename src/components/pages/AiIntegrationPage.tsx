@@ -631,6 +631,36 @@ function CtaBanner() {
   );
 }
 
+/* Quiet links to the industry / tool landing pages (internal linking) */
+function UseCaseLinks() {
+  const { locale } = useTranslation();
+  const links = locale === "DE"
+    ? [
+        { href: "/de/fuer/industrie-energie", label: "Industrie & Energie" },
+        { href: "/de/fuer/zahnarztpraxen", label: "Zahnarztpraxen" },
+      ]
+    : [
+        { href: "/for/industrial-companies", label: "Industrial & energy companies" },
+        { href: "/for/dental-clinics", label: "Dental clinic groups" },
+        { href: "/for/n8n-make-automation", label: "n8n & Make automation" },
+      ];
+  return (
+    <section className="bg-white pt-4 pb-0">
+      <SectionContainer>
+        <p className="text-center text-[15px] text-gray-500 leading-[1.8]" style={{ fontFamily: fonts.body }}>
+          {locale === "DE" ? "Lösungen für: " : "See it for your case: "}
+          {links.map((l, i) => (
+            <span key={l.href}>
+              {i > 0 && <span className="mx-2 text-gray-300">·</span>}
+              <a href={l.href} className="text-gray-700 underline underline-offset-4 hover:text-gray-900">{l.label}</a>
+            </span>
+          ))}
+        </p>
+      </SectionContainer>
+    </section>
+  );
+}
+
 /* ─────────────────────────────────────────────
  * PAGE
  * ────────────────────────��──────────────────── */
@@ -653,6 +683,7 @@ export default function AiIntegrationPage() {
       <TeamSection />
       <AiAgentOffer />
       <AiTrustSection />
+      <UseCaseLinks />
       <CtaBanner />
       <Footer />
     </div>

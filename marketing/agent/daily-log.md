@@ -33,3 +33,7 @@ One entry per morning run: date, data seen, task done, links. Read the last entr
 
 ## 2026-12-13 (site issues task)
 - Ahrefs audit mail 12-12 (Health 100): 3 posts edited on Dec 8 (link fixes) kept the old dateModified → set `updated` 2026-12-08; sitemap lastmod now uses `updated` for all posts. All 65 sitemap pages 200 for Googlebot. Title/meta changes were our own PRs #57/#59.
+
+## 2026-12-20 (site issues task)
+- Ahrefs audit mail 12-19 (75 URLs, 1 error): orphan /for/n8n-make-automation now linked from /services/ai-integration (row with all EN landings; DE page links the 2 DE landings). Removed `inLanguage` from Service schema on 7 pages (the validation error). All 69 sitemap URLs 200 for Googlebot.
+- Validation to request: none needed. Open idea: ~50 titles >60 chars / ~35 metas >160 chars — shorten in a later content run, top-traffic pages first.
