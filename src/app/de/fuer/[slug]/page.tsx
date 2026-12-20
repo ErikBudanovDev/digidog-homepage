@@ -31,7 +31,7 @@ export default async function Page({ params }: Props) {
   if (!d) notFound();
   const service = {
     "@context": "https://schema.org", "@type": "Service", name: d.metaTitle, description: d.metaDescription,
-    provider: { "@id": "https://digidog.org/#org" }, url: `https://digidog.org${d.path}`, inLanguage: d.lang, serviceType: "AI agents and automation",
+    provider: { "@id": "https://digidog.org/#org" }, url: `https://digidog.org${d.path}`, serviceType: "AI agents and automation",
   };
   const faq = {
     "@context": "https://schema.org", "@type": "FAQPage", inLanguage: d.lang,

@@ -16,7 +16,6 @@ const serviceSchema = {
   name: "AI Integration Services & Claude Consulting",
   provider: { "@id": "https://digidog.org/#org" },
   url: "https://digidog.org/services/ai-integration",
-  inLanguage: "en",
   description: "AI automation consulting and implementation for mid-size companies.",
   serviceType: "AI Consulting",
   areaServed: [{ "@type": "Country", name: "United States" }, { "@type": "Country", name: "United Kingdom" }, { "@type": "Country", name: "Germany" }, { "@type": "Country", name: "Austria" }, { "@type": "Country", name: "Switzerland" }],
