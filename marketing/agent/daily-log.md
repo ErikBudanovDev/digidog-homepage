@@ -37,3 +37,8 @@ One entry per morning run: date, data seen, task done, links. Read the last entr
 ## 2026-12-20 (site issues task)
 - Ahrefs audit mail 12-19 (75 URLs, 1 error): orphan /for/n8n-make-automation now linked from /services/ai-integration (row with all EN landings; DE page links the 2 DE landings). Removed `inLanguage` from Service schema on 7 pages (the validation error). All 69 sitemap URLs 200 for Googlebot.
 - Validation to request: none needed. Open idea: ~50 titles >60 chars / ~35 metas >160 chars — shorten in a later content run, top-traffic pages first.
+
+## 2026-12-21 (site issues task)
+- Google Workspace 2-step verification notice (3rd time): genuine Google mail (DKIM + DMARC pass for google.com); the odd "google.com / 2017" text sits only in its plain-text part. Real deadline 16 Feb 2028; Erik turns it on himself, not urgent. Further repeats = info.
+- Site check: all 69 sitemap URLs 200 (normal + Googlebot UA), old redirects fine, no Vercel runtime errors in 7 days, yesterday's Service schema fix is live on all pages. Domain registry expiry 2027-01-19, renewal mail says auto-renew on 12 Jan.
+- No code change. Validation to request: none.
