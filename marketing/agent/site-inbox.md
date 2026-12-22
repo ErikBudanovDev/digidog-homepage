@@ -65,3 +65,7 @@ status: `new` → `passed to solver` → `fixed DATE` / `no action` / `needs Eri
 - 2026-12-20 · Squarespace · info · thread:1a2931292d470948 · annual WHOIS contact information reminder, nothing to do if the details are correct · digidog.org · no action
 - 2026-12-20 · GitHub (vercel[bot]) · info · thread:1a291a59a7aeadca · bot comment on PR #82 (site inbox triage): 1 preview deployment skipped as "Ignored", no failure · PR #82 · no action
 - 2026-12-20 · GitHub (vercel[bot]) · info · thread:1a291a89a19ec37a · bot comment on PR #83 (orphan landing linked, Service schema fixed): preview deployment of digidog-homepage is building, no failure in the mail · PR #83 · no action
+- 2026-12-21 · Vercel · info · thread:1a29994c0fa59dee · marketing mail about "Token Pass" subscription for AI Gateway ($5 and $20 per month plans); not about the site · no URLs · no action
+- 2026-12-21 · GitHub (vercel[bot]) · info · thread:1a296cbaa6b02d0a · bot comment on PR #84 (site inbox triage): 1 preview deployment skipped as "Ignored", no failure · PR #84 · no action
+- 2026-12-21 · GitHub (vercel[bot]) · info · thread:1a296ccedf9bbd62 · bot comment on PR #85 (Workspace 2SV notice verified): 1 preview deployment skipped as "Ignored", no failure · PR #85 · no action
+- 2026-12-21 · GitHub (vercel[bot]) · info · thread:1a2972b40089e657 · bot comment on PR #86 (weekly review): 1 preview deployment skipped as "Ignored", no failure · PR #86 · no action
