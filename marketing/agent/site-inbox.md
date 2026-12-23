@@ -69,3 +69,4 @@ status: `new` → `passed to solver` → `fixed DATE` / `no action` / `needs Eri
 - 2026-12-21 · GitHub (vercel[bot]) · info · thread:1a296cbaa6b02d0a · bot comment on PR #84 (site inbox triage): 1 preview deployment skipped as "Ignored", no failure · PR #84 · no action
 - 2026-12-21 · GitHub (vercel[bot]) · info · thread:1a296ccedf9bbd62 · bot comment on PR #85 (Workspace 2SV notice verified): 1 preview deployment skipped as "Ignored", no failure · PR #85 · no action
 - 2026-12-21 · GitHub (vercel[bot]) · info · thread:1a2972b40089e657 · bot comment on PR #86 (weekly review): 1 preview deployment skipped as "Ignored", no failure · PR #86 · no action
+- 2026-12-22 · Ahrefs · info · thread:1a29f18888c8d4de · marketing mail: Ahrefs product updates Nov–Dec (Agent Desk beta, Paths report in Web Analytics, Bot Analytics API/MCP, keyword lists); not about a problem · no URLs · no action
