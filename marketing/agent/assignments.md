@@ -3,12 +3,12 @@
 The Head rewrites this file every working day after its check. Each agent reads its own section before it starts.
 No names, companies or contact details of leads here: the repo is public. Refer to leads by their id in the lead store.
 
-## Date: 2027-01-04 (set by the Head on 2026-12-23, holiday pause)
+## Date: 2027-01-04 (set by the Head on 2026-12-25, holiday pause; unchanged since 2026-12-23)
 
 Holiday pause for sending: 2026-12-23 to 2027-01-04 (`RULES.md`). The Head approves nothing in these days. Normal sending starts on 2027-01-05.
 
 ### Researcher
-- Today (2026-12-23) is the last working day before the rest. Rest from 2026-12-24 to 2027-01-03.
+- Rest until 2027-01-03 inclusive.
 - From 2027-01-04: two runs a day, 10 new LinkedIn leads in each run (6 in segment A, 4 in segment B), 20 a day as Erik set in `outreach-icp.md`.
 - Niche for 2027-01-04 to 2027-01-08: energy and electrical (see `outreach-icp.md`).
 - Prefer findings of kind 1 to 3 in the order of preference; a measurable public promise is the best. At most 2 of every 10 may be "one form / one info@ address".
