@@ -35,7 +35,7 @@ if (DRY) { console.log(`mode ${st.mode}, sending day ${days.length + 1}, room ${
 const done = [], bad = [];
 for (const [i, l] of list.entries()) {
   if (i) await new Promise((r) => setTimeout(r, 150000 + Math.random() * 90000)); // 2.5 to 4 minutes apart
-  const r = await api("/api/send", { to: l.contact, lead_id: l.id, step: 1, country: l.country, name: /^(Hello|Hi) [A-Z]/.test(l.draft_text) ? l.person.split(" ")[0] : " ", track_open: false });
+  const r = await api("/api/send", { to: l.contact, lead_id: l.id, step: 1, country: l.country, track_open: false });
   if (!r.ok || r.test) { bad.push(`${l.company}: ${r.error || r.code}`); if (bad.length >= 2) break; continue; }
   // the service empties next_step when it marks the lead as sent, so the follow-up text is kept in the notes
   await api("/api/leads", { id: l.id, next_step: l.next_step || "", notes: `${l.notes} | [SENT ${day} ${r.id}]`.slice(-3900) });
