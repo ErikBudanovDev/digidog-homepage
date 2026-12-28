@@ -24,7 +24,7 @@ if (s) {
       if (c && c[1] === "ok" && c.index > w && !/HOLD/.test(l.notes)) { const n = { UK: "Великобритания", US: "США" }[l.country] || l.country; ready[n] = (ready[n] || 0) + 1; }
     }
   } catch {}
-  out.push(`Найдено ${s.found}, переделано из старых ${s.converted}, написано ${s.written}`, `Одобрено ${s.ok}, возвращено ${s.rework}, отклонено ${s.reject}`, `Готово: писем ${Object.entries(ready).map(([c, n]) => `${c} ${n}`).join(", ") || 0}${ready["США"] ? " (США ждут адреса в подписи)" : ""}, бумажных ${s.ready_letter}`, `Email всего: отправлено ${ch("email", "sent") + ch("email", "accepted") + ch("email", "replied") + ch("email", "call") + ch("email", "no")}, ответов ${ch("email", "replied") + ch("email", "call")}`);
+  out.push(`Найдено ${s.found}, переделано из старых ${s.converted}, написано ${s.written}`, `Одобрено ${s.ok}, возвращено ${s.rework}, отклонено ${s.reject}`, `Готово: писем ${Object.entries(ready).map(([c, n]) => `${c} ${n}`).join(", ") || 0}${ready["США"] ? " (США ждут адреса в подписи)" : ""}, бумажных ${s.ready_letter}`, `Email всего: отправлено ${ch("email", "sent") + ch("email", "accepted") + ch("email", "replied") + ch("email", "call")}, ответов ${ch("email", "replied") + ch("email", "call")}`);
 } else out.push("⚠️ База лидов не отвечает");
 out.push("");
 for (const n of ["finder", "writer", "checker", "sender"]) { const r = runs[n]; out.push(!r ? `⚠️ ${NAMES[n]}: сегодня не запускался` : `${r.ok ? "✅" : "❌"} ${NAMES[n]} ${r.hm}: ${esc(r.text.slice(0, 220))}`); }
