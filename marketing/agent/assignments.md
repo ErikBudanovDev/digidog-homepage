@@ -3,7 +3,7 @@
 The Head rewrites this file every working day after its check. Each agent reads its own section before it starts.
 No names, companies or contact details of leads here: the repo is public. Refer to leads by their id in the lead store.
 
-## Date: 2027-01-04 (set by the Head on 2026-12-25, holiday pause; unchanged since 2026-12-23)
+## Date: 2027-01-04 (set by the Head on 2026-12-28, holiday pause; unchanged since 2026-12-23)
 
 Holiday pause for sending: 2026-12-23 to 2027-01-04 (`RULES.md`). The Head approves nothing in these days. Normal sending starts on 2027-01-05.
 
