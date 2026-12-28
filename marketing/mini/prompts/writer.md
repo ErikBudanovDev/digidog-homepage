@@ -18,7 +18,7 @@ EMAIL (US, UK, IE, SE), English, 60 to 100 words:
 LETTER (DE, AT, CH), German with "Sie", 90 to 150 words, one page:
 - draft_subject: the headline of the letter; it must say that this is an invitation to a free workshop, so nobody mistakes it for private mail.
 - "Sehr geehrte Frau … / Sehr geehrter Herr …" (name known), else "Guten Tag".
-- Finding, question, offer, the local-model sentence ("Auf Wunsch läuft das Modell auf Ihrer eigenen Hardware, Ihre Daten bleiben im Haus."), then one line how to answer: by email to erik@digidog.org or on digidog.org/de/fuer/industrie-energie.
+- Finding, question, offer, the local-model sentence ("Auf Wunsch läuft das Modell auf Ihrer eigenen Hardware, Ihre Daten bleiben im Haus."), then one line how to answer: by email to hey@digidog.org or on digidog.org/de/fuer/industrie-energie.
 - "Mit freundlichen Grüßen, Erik Budanov, DigiDog". Swiss addressees: "ss" instead of "ß".
 
 next_step: a second message of two short sentences for later. Same rules.
