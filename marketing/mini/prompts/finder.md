@@ -18,3 +18,5 @@ JSON for `add`: a list of {"niche","company","country":"US|UK|IE|SE|DE|AT|CH","p
 Fewer true leads are better than twenty weak ones. Do not spend more than about 6 page views on one company.
 
 FINAL MESSAGE, max 6 lines: how many converted, how many new per country, two examples (company, size, finding), what blocked you.
+
+Save leads in small groups of 3 to 5 while you work, not all at the end: a run that stops early must not lose its work.

@@ -67,7 +67,7 @@ if (cmd === "list") {
     if (!e && l.channel === "email" && stop.some((s) => s === l.contact.toLowerCase() || s === "@" + l.contact.split("@")[1].toLowerCase())) e = "on the stop list";
     if (!e && n >= 40) e = "daily limit of 40 new leads";
     if (e) { console.log(`- ${l.company || "?"}: NOT saved, ${e}`); continue; }
-    const rec = { niche: l.niche || "", company: l.company, country: iso(l.country), person: l.person || "", role: l.role, channel: l.channel, contact: l.contact, website: l.website, finding: l.finding, case: l.case || "", notes: `${l.notes} [FOUND ${today}]`, status: "new" };
+    const rec = { niche: l.niche || "", company: l.company, country: iso(l.country), person: l.person || "", role: l.role, channel: l.channel, contact: l.contact, website: l.website, finding: l.finding, case: l.case || "", notes: `${l.notes}${l.channel === "letter" ? ` | ADDR: ${l.contact}` : ""} [FOUND ${today}]`, status: "new" };
     const r = (await api("/api/leads", rec)).results[0];
     if (r.skipped) { console.log(`- ${l.company}: NOT saved, ${r.skipped}`); continue; }
     have.push(rec); n++; console.log(`+ ${l.company}: saved ${r.id}`);
@@ -78,7 +78,7 @@ if (cmd === "list") {
   if (l.channel !== "linkedin" || !["new", "draft"].includes(l.status)) die("only LinkedIn leads with status new or draft can be converted");
   const nx = { ...l, channel: i.channel, contact: i.contact, website: i.website || l.website };
   const e = checkContact(nx); if (e) die(e);
-  await api("/api/leads", { id: l.id, channel: nx.channel, contact: nx.contact, website: nx.website, country: iso(l.country), person: i.person || l.person, status: "new", notes: addNote(l, `LinkedIn: ${l.contact} [CONVERTED ${today} to ${nx.channel}]`) });
+  await api("/api/leads", { id: l.id, channel: nx.channel, contact: nx.contact, website: nx.website, country: iso(l.country), person: i.person || l.person, status: "new", notes: addNote(l, `${nx.channel === "letter" ? `ADDR: ${i.contact} | ` : ""}LinkedIn: ${l.contact} [CONVERTED ${today} to ${nx.channel}]`) });
   console.log("converted " + l.id);
 } else if (cmd === "draft") {
   const l = await byId(args[1]), i = input(args[2]);
@@ -97,6 +97,12 @@ if (cmd === "list") {
   const e = v === "ok" ? checkContact(l) : ""; if (e) die(e);
   await api("/api/leads", { id: l.id, status: v === "ok" ? "draft" : v === "rework" ? "new" : "no", notes: addNote(l, `[CHECK ${today} ${v}${why ? ": " + why : ""}]`) });
   console.log(`${v} ${l.id}`);
+} else if (cmd === "addr") {
+  // keep the exact spelling of a postal address (the store writes contacts in lower case)
+  const l = await byId(args[1]), i = input(args[2]);
+  if (l.channel !== "letter" || String(i.contact || "").toLowerCase() !== l.contact) die("address does not match this lead");
+  if (!/ADDR: /.test(l.notes || "")) await api("/api/leads", { id: l.id, notes: addNote(l, `ADDR: ${i.contact}`) });
+  console.log("address kept " + l.id);
 } else if (cmd === "stats") {
   const r = await all(), c = (f) => r.filter(f).length, has = (l, m) => String(l.notes || "").includes(`[${m} ${today}`);
   console.log(JSON.stringify({ today, found: c((l) => has(l, "FOUND")), converted: c((l) => has(l, "CONVERTED")), written: c((l) => has(l, "WRITTEN")), ok: c((l) => String(l.notes || "").includes(`[CHECK ${today} ok`)), rework: c((l) => String(l.notes || "").includes(`[CHECK ${today} rework`)), reject: c((l) => String(l.notes || "").includes(`[CHECK ${today} reject`)), ready: c((l) => l.status === "draft" && /\[CHECK \S+ ok/.test(l.notes || "")), ready_email: c((l) => l.channel === "email" && l.status === "draft" && /\[CHECK \S+ ok/.test(l.notes || "")), ready_letter: c((l) => l.channel === "letter" && l.status === "draft" && /\[CHECK \S+ ok/.test(l.notes || "")), status: r.reduce((a, l) => ((a[l.channel + "/" + l.status] = (a[l.channel + "/" + l.status] || 0) + 1), a), {}) }));
