@@ -26,12 +26,13 @@ LinkedIn is not automated any more: LinkedIn forbids bots and may block the prof
 
 `new` → `draft` → `sent` → `replied` → `call`; `no`, `stop`. Markers in `notes`, written by `lead.mjs`: `[FOUND date]`, `[CONVERTED date to channel]`, `[WRITTEN date]`, `[CHECK date ok|rework|reject: reason]`. Older notes are never deleted.
 
-## Sending (not active yet)
+## Sending (active since 2026-12-28 for the UK, Erik: "Отправляй")
 
-- Only messages with a `[CHECK … ok]` not older than 7 days.
+- Only messages with a `[CHECK … ok]` not older than 14 days. A script sends (`marketing/mini/send.mjs`), agents never do.
+- USA starts when the postal address is in the mail footer.
 - Start with 5 emails a day and grow to 20 in ten sending days; stop at more than 3% bounces or any spam complaint.
 - One first message and one follow-up. After that nothing more.
-- Starts only after Erik's "yes" in the marketing manager chat. No agent calls `/api/send` or `/api/mode`.
+- No agent calls `/api/send` or `/api/mode`.
 
 ## What always goes to Erik
 
