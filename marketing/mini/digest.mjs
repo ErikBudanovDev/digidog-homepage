@@ -16,8 +16,15 @@ for (const l of fs.existsSync(D + "/status.log") ? fs.readFileSync(D + "/status.
 let s = null; try { s = JSON.parse(execFileSync(process.execPath, [D + "/lead.mjs", "stats"], { encoding: "utf8" })); } catch {}
 const out = [`<b>DigiDog, ${day.slice(8)}.${day.slice(5, 7)}</b>`];
 if (s) {
-  const t = (k) => Object.entries(s.status).filter(([x]) => x.endsWith("/" + k)).reduce((a, [, n]) => a + n, 0);
-  out.push(`Найдено ${s.found}, переделано из старых ${s.converted}, написано ${s.written}`, `Одобрено ${s.ok}, возвращено ${s.rework}, отклонено ${s.reject}`, `Готово к отправке: писем ${s.ready_email}, бумажных ${s.ready_letter}`, `Всего: отправлено ${t("sent") + t("accepted") + t("replied") + t("call")}, ответов ${t("replied") + t("call")}, звонков ${t("call")}`);
+  const ch = (c, k) => s.status[c + "/" + k] || 0;
+  const ready = {}; // approved, not on hold, by country
+  try {
+    for (const l of JSON.parse(execFileSync(process.execPath, [D + "/lead.mjs", "list", "--status", "draft", "--channel", "email", "--limit", "500", "--fields", "country,notes"], { encoding: "utf8", maxBuffer: 2e7 }))) {
+      const w = l.notes.lastIndexOf("[WRITTEN "), c = [...l.notes.matchAll(/\[CHECK \S+ (ok|rework|reject)/g)].pop();
+      if (c && c[1] === "ok" && c.index > w && !/HOLD/.test(l.notes)) { const n = { UK: "Великобритания", US: "США" }[l.country] || l.country; ready[n] = (ready[n] || 0) + 1; }
+    }
+  } catch {}
+  out.push(`Найдено ${s.found}, переделано из старых ${s.converted}, написано ${s.written}`, `Одобрено ${s.ok}, возвращено ${s.rework}, отклонено ${s.reject}`, `Готово: писем ${Object.entries(ready).map(([c, n]) => `${c} ${n}`).join(", ") || 0}${ready["США"] ? " (США ждут адреса в подписи)" : ""}, бумажных ${s.ready_letter}`, `Email всего: отправлено ${ch("email", "sent") + ch("email", "accepted") + ch("email", "replied") + ch("email", "call") + ch("email", "no")}, ответов ${ch("email", "replied") + ch("email", "call")}`);
 } else out.push("⚠️ База лидов не отвечает");
 out.push("");
 for (const n of ["finder", "writer", "checker", "sender"]) { const r = runs[n]; out.push(!r ? `⚠️ ${NAMES[n]}: сегодня не запускался` : `${r.ok ? "✅" : "❌"} ${NAMES[n]} ${r.hm}: ${esc(r.text.slice(0, 220))}`); }
