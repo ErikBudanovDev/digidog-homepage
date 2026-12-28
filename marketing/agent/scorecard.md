@@ -33,3 +33,4 @@ One row per finished task. `edits` = how many times Erik had to correct or redo 
 | 2026-12-20 | site inbox: Ahrefs audit 12-19 → orphan landing linked, Service schema fixed (7 pages) | 0 | 1 | S | npm ci needed before build; title/meta lengths (≈50 pages) left for a content run |
 | 2026-12-21 | site inbox: Workspace 2-step verification notice checked, site health check | 0 | 0 | S | Mail is genuine (DKIM/DMARC pass), earlier "possible phishing" note corrected; no code change needed |
 | 2026-12-21 | weekly review #3: skill edits proposed, benchmarks B1–B5 dry (11/19), outreach team runs checked | 0 | 1 | M | propose_skills tool missing again; found old city on /contact map and outreach tasks not tied to a computer |
+| 2026-12-28 | weekly review #4: 1 new skill edit proposed (scorecard row every run), benchmarks B1–B5 dry (11/19) | 0 | 1 | S | propose_skills missing again; Ahrefs GSC still empty; no scorecard rows for the 5 holiday runs |
