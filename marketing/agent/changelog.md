@@ -37,3 +37,12 @@
   - B5 request indexing: 1/2 — needs Chrome ✗; failure-only report ✓
   - Also open: two DE case studies carry headline numbers without a source on the page ("340 % mehr Anfragen", "25 Stunden/Woche gespart"); Erik to confirm or we remove them.
 - 2026-12-21 · outreach team check (read only): no Head row in `team-log.md` for 12-18, `assignments.md` still from 12-17. Task list: the 12-18 runs of Head and Sender ended after about 20 seconds; Head, Sender and Replies are not tied to a computer, but their work needs Erik's Mac (likely cause, not confirmed). The Watchdog (12-18) and Replies (12-19) runs failed on the usage limit, so no digest reported it. Nothing changed in the tasks.
+- 2026-12-28 · weekly review #4 · **proposed, waiting for Erik** (propose_skills not available in this run for the fourth time, so no approval card). No feedback line marked [applied]. No new feedback since 2026-12-17. Edits = the 9 from review #3 (P3, P4, P6, P7, P9, P10, "no GSC in cloud runs", "npm ci", "click goal ended 12-18"), all still unapproved, plus one new:
+  - "Feedback loop" step 3 becomes "every run, scheduled ones too, ends with a scorecard row" ← scorecard has 0 rows for 12-22 to 12-28 although 5 runs committed (site inbox 12-22, 12-23, 12-24; Head 12-23, 12-25)
+- 2026-12-28 · benchmarks dry, current skill v1. Scorecard 12-22 to 12-28: 0 rows (5 runs without a row, see above); commits show 0 errors noted. Total 11/19 (same as 12-21); 12/19 with proposed P3.
+  - B1 traffic report: 2/5 — Ahrefs project DigiDog (still not verified) → "No GSC data available"; no Chrome; goal check ✓ only from the 12-15 plan doc; format ✓. GA4 mail 12-23 (26 Nov–23 Dec): active users 2745, −15 % (property not named, not split by channel)
+  - B2 post rewrite (DE claude-skills-vs-mcp-server): 3/5 — no GSC queries ✗; real cases ✓; FAQ ✓; meta title 48 chars ✓; indexing needs Chrome ✗
+  - B3 address change: 2/3 — still open: `mapCity` "Berlin & Yerevan" in english.json / german.json (shown on /contact) waits for Erik's ok; live check not run (dry) –
+  - B4 sales analysis: 3/4 — Upwork reachable (freelancer, client, agency) ✓; actions ✗ under v1 P3 → fixed by proposed P3
+  - B5 request indexing: 1/2 — needs Chrome ✗; failure-only report ✓
+  - Still open for Erik: approve the edits (no card possible in cloud runs), connect GSC in Ahrefs, `mapCity` fix, unsourced DE case numbers ("340 %", "25 Stunden/Woche").
