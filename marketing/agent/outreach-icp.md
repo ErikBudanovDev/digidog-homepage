@@ -1,7 +1,7 @@
 # Outreach target profile
 
 Single source for the Researcher and Writer agents. Edited only by the marketing manager chat on Erik's instruction.
-Last change: 2026-12-17 — Erik asked for a campaign for mid-size and larger companies and for a Head agent that approves the daily work (see `RULES.md`). Before: 2026-11-26 — Erik removed clinics ("very difficult clients").
+Last change: 2026-12-28 — new offer (free workshop, local models), countries USA, UK/IE, DACH, LinkedIn no longer automated. Before: 2026-12-17 — Erik asked for a campaign for mid-size and larger companies and for a Head agent that approves the daily work (see `RULES.md`). Before: 2026-11-26 — Erik removed clinics ("very difficult clients").
 
 ## Who we look for
 
@@ -31,13 +31,11 @@ Clinics, medical and dental practices, hospitals; companies and groups with more
 | until Dec 4, 2026 | Energy and electrical | electrical engineering and installation firms (Elektrotechnik, Elektroanlagenbau), solar / PV and energy-project companies, energy service providers, small municipal utilities, makers of electrical equipment and switchgear |
 | Dec 7–11 | Machinery and equipment | machine and plant builders (Maschinenbau, Anlagenbau), precision engineering, industrial equipment makers |
 | Dec 14–22 | Industrial services and technical trade | maintenance and service companies, measurement and testing technology, technical wholesalers and distributors |
-| Dec 23 – Jan 4 | No sending (holidays), see `RULES.md` | Researcher and Writer rest Dec 24 – Jan 3 |
+| Dec 28 – Jan 4 | Industrial services and technical trade | as above; building the stock, nothing is sent |
 | Jan 5–8, 2027 | Energy and electrical | as above |
 | from Jan 11, 2027 | One niche a week, the Head picks it by reply rate | energy and electrical, machinery and equipment, industrial services |
 
-**Daily number (Erik, 2026-12-17): 20 new LinkedIn leads each working day, in two Researcher runs of 10 (6 in segment A and 4 in segment B each).** We look at the results and raise the number later. No new email leads until Erik decides the email channel (separate mailbox and postal address).
-
-Regions and channels stay as before: LinkedIn for Germany, Austria, Switzerland and the UK; email only for the USA and UK limited companies.
+**Daily number: 20 leads each working day** (Erik, 2026-12-17). Countries and channels: see the table in `RULES.md`. About half USA, a quarter UK and Ireland, a quarter Germany, Austria and Switzerland (Erik, 2026-12-28: "America, Germany, Europe").
 
 ## What counts as a finding
 
@@ -60,22 +58,19 @@ Save the page URL. No finding = no lead. Never guess internal facts (which ERP t
 
 **How Erik reasons, use the same logic:** a public promise is a test we can run. If a company promises an answer within 24 hours, an honest enquiry sent at a known time can be checked 25 hours later, and the real answer time is a fact nobody else can tell them. Mark such leads with `promise: <what they promise>` in `notes`. The test enquiry itself is sent only from the marketing-manager chat after Erik approves the text; agents never send it. It must be truthful: Erik's real name, who he is and why he asks — never a made-up customer request.
 
-## The offer
+## The offer (Erik, 2026-12-28)
 
-A **free intro call, 30 minutes**, with Erik: we walk through one of their processes and say honestly whether an AI agent fits.
-What we would build for a shared enquiry inbox: the inbox or form is connected to an AI model — Claude or a local model on their own hardware, their choice — that reads each request, sorts it by service, branch and urgency, and prepares the answer for the right person to approve.
-German wording: "kostenloses Erstgespräch, 30 Minuten".
+**A free online workshop, 60 minutes**, with Erik and up to five people of the company. They show how one process runs today; Erik asks how they do it, draws the process and says which steps AI can take over and which it should not. They keep the process map either way. German: "kostenloser Workshop, 60 Minuten, online".
 
-- First LinkedIn note in DACH and the UK: finding + one question only. No offer, no link, no "AI", no "DigiDog".
-- **LinkedIn without Premium (Erik, 2026-12-02):** the 5 notes a month are used up, so connection requests go WITHOUT a note. The message text (finding + question, max 300 characters) is saved in `draft_text` and sent as the first message only after the person accepts. Up to 15 requests a day. **Since 2026-12-17 the Head agent approves the daily batch, the first message and the one follow-up (rules in `RULES.md`); Erik approves answers to people who replied and anything new.**
-- The finding in the note must be re-checked on the company's page on the day of sending. Do not turn a list of named offices or products into a count unless the page shows exactly that count.
-- The intro call is offered after the person answers, or in the day-3 follow-up.
-- Email (USA, UK): finding, one line with a matching case, one question. The intro call may be named in the follow-up.
+- **Data stays in-house:** on request the AI model runs on the company's own hardware (a local model), connected to their own documents and process knowledge. Cloud models such as Claude are the other option; the company decides.
+- **After the workshop:** a fixed-price pilot of 2–3 weeks on one process. Named only when the person asks.
+- For a shared enquiry inbox we would connect the inbox to an AI model that reads each request, sorts it and prepares the answer for the right person to approve.
 
 ## Case facts the Writer may use
 
 We have no AI-agent project in industry or energy yet. Never claim one. Use only these lines, unchanged in meaning:
 
+- Erik is an engineer (TU Wien); before DigiDog he worked in system development at SMA Solar Technology and in digital project management at Siemens. Strongest line for energy and industry.
 - For three years (2022–2025) we ran website operations for PRÜFTECHNIK, the industrial condition-monitoring brand of Fluke, in German and English.
 - We built the website of Technik Hoffmann, a German precision engineering company.
 - We run our own company on AI agents: more than 12 SaaS tools replaced by one AI-operated system; tool costs went from $1,200 to $210 a month.
