@@ -83,8 +83,9 @@ if (cmd === "list") {
 } else if (cmd === "draft") {
   const l = await byId(args[1]), i = input(args[2]);
   if (!["new", "draft"].includes(l.status) || !["email", "letter"].includes(l.channel)) die("only new or draft leads with channel email or letter");
-  const words = String(i.draft_text || "").split(/\s+/).filter(Boolean).length, max = l.channel === "email" ? 110 : 170;
+  const words = String(i.draft_text || "").split(/\s+/).filter(Boolean).length, max = l.channel === "email" ? 118 : 170;
   if (!i.draft_subject || !i.draft_text) die("draft_subject and draft_text are required");
+  if (l.channel === "email" && !/your own (server|hardware|machine|computers?)|in-house|on site|on-site/i.test(i.draft_text)) die("the local-model sentence is missing");
   if (words > max) die(`text has ${words} words, max ${max}`);
   if (/\[(first name|company|name|firma|vorname)\]|\{\{/i.test(i.draft_text + i.draft_subject)) die("a placeholder is still in the text");
   await api("/api/leads", { id: l.id, status: "draft", draft_subject: i.draft_subject, draft_text: i.draft_text, next_step: i.next_step || "", notes: addNote(l, `[WRITTEN ${today}]`) });
