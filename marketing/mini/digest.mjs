@@ -20,7 +20,7 @@ if (s) {
   out.push(`Найдено ${s.found}, переделано из старых ${s.converted}, написано ${s.written}`, `Одобрено ${s.ok}, возвращено ${s.rework}, отклонено ${s.reject}`, `Готово к отправке: писем ${s.ready_email}, бумажных ${s.ready_letter}`, `Всего: отправлено ${t("sent") + t("accepted") + t("replied") + t("call")}, ответов ${t("replied") + t("call")}, звонков ${t("call")}`);
 } else out.push("⚠️ База лидов не отвечает");
 out.push("");
-for (const n of ["finder", "writer", "checker"]) { const r = runs[n]; out.push(!r ? `⚠️ ${NAMES[n]}: сегодня не запускался` : `${r.ok ? "✅" : "❌"} ${NAMES[n]} ${r.hm}: ${esc(r.text.slice(0, 220))}`); }
+for (const n of ["finder", "writer", "checker", "sender"]) { const r = runs[n]; out.push(!r ? `⚠️ ${NAMES[n]}: сегодня не запускался` : `${r.ok ? "✅" : "❌"} ${NAMES[n]} ${r.hm}: ${esc(r.text.slice(0, 220))}`); }
 for (const n of Object.keys(runs)) { const f = `${D}/logs/${n}.last.txt`; if (!fs.existsSync(f)) continue; for (const l of fs.readFileSync(f, "utf8").split("\n")) { const i = l.indexOf("НУЖЕН ЭРИК:"); if (i >= 0) out.push(`<b>Нужно от вас:</b> ${esc(l.slice(i + 11).trim().slice(0, 300))}`); } }
 const msg = out.join("\n").slice(0, 3900);
 fs.writeFileSync(D + "/logs/digest-last.txt", msg);
