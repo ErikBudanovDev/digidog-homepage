@@ -16,4 +16,5 @@ job finder  3 12 /bin/zsh $D/run_agent.sh finder
 job writer  4 21 /bin/zsh $D/run_agent.sh writer
 job checker 5 17 /bin/zsh $D/run_agent.sh checker
 job sender 13 23 $NODE $D/send.mjs
+job sender_us 18 12 $NODE $D/send.mjs --country US
 job digest 20 12 $NODE $D/digest.mjs

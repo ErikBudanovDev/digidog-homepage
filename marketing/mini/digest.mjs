@@ -6,7 +6,7 @@ import { createRequire } from "node:module";
 import { execFileSync } from "node:child_process";
 const HOME = process.env.HOME, D = path.join(HOME, "agents/digidog"), DRY = process.argv.includes("--dry");
 const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Yerevan" }).format(new Date());
-const NAMES = { finder: "Поиск", writer: "Автор", checker: "Проверка", sender: "Отправка" };
+const NAMES = { finder: "Поиск", writer: "Автор", checker: "Проверка", sender: "Отправка", sender_us: "Отправка США" };
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const runs = {};
 for (const l of fs.existsSync(D + "/status.log") ? fs.readFileSync(D + "/status.log", "utf8").split("\n") : []) {
@@ -24,10 +24,10 @@ if (s) {
       if (c && c[1] === "ok" && c.index > w && !/HOLD/.test(l.notes)) { const n = { UK: "Великобритания", US: "США" }[l.country] || l.country; ready[n] = (ready[n] || 0) + 1; }
     }
   } catch {}
-  out.push(`Найдено ${s.found}, переделано из старых ${s.converted}, написано ${s.written}`, `Одобрено ${s.ok}, возвращено ${s.rework}, отклонено ${s.reject}`, `Готово: писем ${Object.entries(ready).map(([c, n]) => `${c} ${n}`).join(", ") || 0}${ready["США"] ? " (США ждут адреса в подписи)" : ""}, бумажных ${s.ready_letter}`, `Email всего: отправлено ${ch("email", "sent") + ch("email", "accepted") + ch("email", "replied") + ch("email", "call")}, ответов ${ch("email", "replied") + ch("email", "call")}`);
+  out.push(`Найдено ${s.found}, переделано из старых ${s.converted}, написано ${s.written}`, `Одобрено ${s.ok}, возвращено ${s.rework}, отклонено ${s.reject}`, `Готово: писем ${Object.entries(ready).map(([c, n]) => `${c} ${n}`).join(", ") || 0}, бумажных ${s.ready_letter}`, `Email всего: отправлено ${ch("email", "sent") + ch("email", "accepted") + ch("email", "replied") + ch("email", "call")}, ответов ${ch("email", "replied") + ch("email", "call")}`);
 } else out.push("⚠️ База лидов не отвечает");
 out.push("");
-for (const n of ["finder", "writer", "checker", "sender"]) { const r = runs[n]; out.push(!r ? `⚠️ ${NAMES[n]}: сегодня не запускался` : `${r.ok ? "✅" : "❌"} ${NAMES[n]} ${r.hm}: ${esc(r.text.slice(0, 220))}`); }
+for (const n of ["finder", "writer", "checker", "sender", "sender_us"]) { const r = runs[n]; out.push(!r ? `⚠️ ${NAMES[n]}: сегодня не запускался` : `${r.ok ? "✅" : "❌"} ${NAMES[n]} ${r.hm}: ${esc(r.text.slice(0, 220))}`); }
 for (const n of Object.keys(runs)) { const f = `${D}/logs/${n}.last.txt`; if (!fs.existsSync(f)) continue; for (const l of fs.readFileSync(f, "utf8").split("\n")) { const i = l.indexOf("НУЖЕН ЭРИК:"); if (i >= 0) out.push(`<b>Нужно от вас:</b> ${esc(l.slice(i + 11).trim().slice(0, 300))}`); } }
 const msg = out.join("\n").slice(0, 3900);
 fs.writeFileSync(D + "/logs/digest-last.txt", msg);

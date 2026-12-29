@@ -7,7 +7,7 @@ STEP 1, OLD STOCK FIRST. `list --channel linkedin --status new,draft` shows comp
 - DE, AT, CH: take the postal address from the imprint (Impressum) → {"channel":"letter","contact":"Company, Street Number, ZIP City","website":"<page of the finding>"}.
 Leave a lead alone when you cannot find a published contact.
 
-STEP 2, NEW LEADS up to the 20. For now (since 2026-12-28) emails go out only to the UK, so: at least 12 from the UK, about 4 from the USA, about 4 from Germany, Austria and Switzerland. Back to half USA when RULES.md says the USA is open. Use the niche and the segments from outreach-icp.md. Start from trade directories, association member lists, "best contractors / distributors in <state>" lists and job ads, then open the company's own site.
+STEP 2, NEW LEADS up to the 20. About half from the USA, a quarter UK and Ireland, a quarter Germany, Austria and Switzerland. Fewer than 10 approved emails ready for the UK or the USA: fill that country first. Use the niche and the segments from outreach-icp.md. Start from trade directories, association member lists, "best contractors / distributors in <state>" lists and job ads, then open the company's own site.
 For every lead:
 1. Size from the company's own site, a job ad or a business register: segment A 50–500 people, segment B 500–5,000. No size found = no lead.
 2. A person: owner, CEO, president or managing director for A; the head of the department that owns the process for B. The name must be published. For an email lead without a published personal address use the best general address and still name the person.
