@@ -2,6 +2,7 @@
 // Zero dependencies. Storage: append-only JSONL files in DATA_DIR.
 import http from "node:http";
 import net from "node:net";
+import dns from "node:dns/promises";
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
@@ -179,6 +180,11 @@ const page = (res, code, title, body) => {
 const readBody = (req) => new Promise((resolve) => { let b = ""; req.on("data", (c) => { b += c; if (b.length > 200000) req.destroy(); }); req.on("end", () => resolve(b)); });
 const authed = (req) => TOKEN && req.headers.authorization === "Bearer " + TOKEN;
 const GIF = Buffer.from("R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7", "base64");
+// The server's IP must point back to mail.<domain>: with the provider's default name, Trend Micro refused our mail as a home line (2026-12-29).
+const ptrReady = async () => {
+  const host = "mail." + FROM_ADDR.split("@")[1];
+  try { const [ip] = await dns.resolve4(host); return (await dns.reverse(ip)).some((h) => h.toLowerCase().replace(/\.$/, "") === host); } catch { return false; }
+};
 const sentToday = () => { const d = now().slice(0, 10); return messages.filter((m) => !m.test && m.ts.slice(0, 10) === d).length; };
 const isAuto = (m, ua = "") => Date.now() - Date.parse(m.ts) < 45000 || /bot|scan|proofpoint|barracuda|mimecast|preview|headless|python|curl|go-http/i.test(ua);
 
@@ -308,6 +314,7 @@ article{background:#fff;border-radius:12px;padding:14px 16px;margin:0 0 10px;box
         const step = Number(body.step || 0);
         if (!test && messages.some((m) => m.to === to && m.step === step)) return json(res, 409, { error: "this step was already sent to this address" });
         if (!test && sentToday() >= DAILY_CAP) return json(res, 429, { error: `daily cap of ${DAILY_CAP} reached` });
+        if (!test && !(await ptrReady())) return json(res, 503, { error: "PTR сервера ещё не настроен, отправка ждёт" });
         const m = { id: tok(9), lead_id: body.lead_id || null, to, name: body.name || "", subject: (test && mode === "test" ? "[TEST] " : "") + subject, step, country: body.country || "", test, ts: now(), unsub: tok(12), links: {} };
         const { data, links } = buildEmail(m, text, body.track_open !== false);
         m.links = links;
