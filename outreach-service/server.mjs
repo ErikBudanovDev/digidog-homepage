@@ -181,9 +181,18 @@ const readBody = (req) => new Promise((resolve) => { let b = ""; req.on("data", 
 const authed = (req) => TOKEN && req.headers.authorization === "Bearer " + TOKEN;
 const GIF = Buffer.from("R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7", "base64");
 // The server's IP must point back to mail.<domain>: with the provider's default name, Trend Micro refused our mail as a home line (2026-12-29).
+// Asked at the provider's own name servers, because public resolvers keep the old name for up to a day.
+const PTR_NS = (process.env.PTR_NS || "rdns1.hostinger.com,rdns2.hostinger.com").split(",");
 const ptrReady = async () => {
   const host = "mail." + FROM_ADDR.split("@")[1];
-  try { const [ip] = await dns.resolve4(host); return (await dns.reverse(ip)).some((h) => h.toLowerCase().replace(/\.$/, "") === host); } catch { return false; }
+  try {
+    const [ip] = await dns.resolve4(host);
+    for (const ns of PTR_NS) {
+      const r = new dns.Resolver(); r.setServers(await dns.resolve4(ns.trim()));
+      if (!(await r.reverse(ip)).some((h) => h.toLowerCase().replace(/\.$/, "") === host)) return false;
+    }
+    return true;
+  } catch { return false; }
 };
 const sentToday = () => { const d = now().slice(0, 10); return messages.filter((m) => !m.test && m.ts.slice(0, 10) === d).length; };
 const isAuto = (m, ua = "") => Date.now() - Date.parse(m.ts) < 45000 || /bot|scan|proofpoint|barracuda|mimecast|preview|headless|python|curl|go-http/i.test(ua);
