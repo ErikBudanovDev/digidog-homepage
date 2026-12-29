@@ -30,7 +30,7 @@ LinkedIn is not automated any more: LinkedIn forbids bots and may block the prof
 
 - Only messages with a `[CHECK … ok]` not older than 14 days. A script sends (`marketing/mini/send.mjs`), agents never do.
 - USA open since 2026-12-29: the postal address is in the mail footer (env POSTAL on the VPS). Never send to the USA without it.
-- Start with 5 emails a day and grow to 20 in ten sending days; stop at more than 3% bounces or any spam complaint.
+- Start with 5 emails a day and grow to 20 in ten sending days; stop at more than 3% bounces or any spam complaint. Since 2026-12-29 the service refuses real sends until the reverse DNS is mail.digidog-services.com (first bounce: Trend Micro, IP on their dynamic-user list).
 - One first message and one follow-up. After that nothing more.
 - No agent calls `/api/send` or `/api/mode`.
 
