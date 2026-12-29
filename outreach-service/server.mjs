@@ -139,16 +139,18 @@ function buildEmail(m, text, trackOpen) {
 <div style="font-size:14px;line-height:1.45"><a href="${esc(SIG_SITE)}" style="color:#0057ff;text-decoration:none">${esc(siteLabel)}</a></div>
 </td></tr></table>`;
   const footerText = `\n\n--\n${POSTAL ? POSTAL + "\n" : ""}If you'd rather not hear from me, unsubscribe here: ${unsubUrl}`;
-  const footerHtml = `<p style="margin:28px 0 0;padding-top:14px;border-top:1px solid #e8ebf0;font-size:12px;line-height:1.5;color:#9aa1ad">${POSTAL ? esc(POSTAL) + "<br>" : ""}Not relevant? <a href="${unsubUrl}" style="color:#9aa1ad;text-decoration:underline">Unsubscribe</a> and I won't write again.</p>`;
+  const footerHtml = `<p style="margin:28px 0 0;padding-top:14px;border-top:1px solid #e8ebf0;font-size:12px;line-height:1.5;color:#6b7280">${POSTAL ? esc(POSTAL) + "<br>" : ""}Not relevant? <a href="${unsubUrl}" style="color:#6b7280;text-decoration:underline">Unsubscribe</a> and I won't write again.</p>`;
   const pixel = trackOpen ? `<img src="${BASE}/o/${m.id}.gif" width="1" height="1" alt="" style="display:none">` : "";
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"></head>
-<body style="margin:0;padding:0;background:#ffffff">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:8px 4px">
-<div style="max-width:560px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<body style="margin:0;padding:0;background:#f4f6f9">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f4f6f9" style="background:#f4f6f9"><tr><td align="center" style="padding:24px 12px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="max-width:600px;background:#ffffff;border:1px solid #dfe4ec;border-radius:12px;border-collapse:separate"><tr>
+<td align="left" style="padding:28px 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
 ${htmlBody}
 ${sigHtml}
 ${footerHtml}
-</div></td></tr></table>${pixel}</body></html>`;
+</td></tr></table>
+</td></tr></table>${pixel}</body></html>`;
   const boundary = "b_" + tok(12);
   const headers = [
     `From: ${encWord(FROM_NAME)} <${FROM_ADDR}>`,
