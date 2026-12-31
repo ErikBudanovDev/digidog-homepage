@@ -292,7 +292,7 @@ function HeroSection() {
                 aria-label={
                   locale === "DE"
                     ? "KI-Agenten für Ihr Unternehmen mit Claude, ChatGPT, Grok oder lokaler KI"
-                    : "AI agents for your business with Claude, ChatGPT, Grok or local AI"
+                    : "AI agents & AI automation for your business with Claude, ChatGPT, Grok or local AI"
                 }
               >
                 <span

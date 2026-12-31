@@ -42,3 +42,10 @@ One entry per morning run: date, data seen, task done, links. Read the last entr
 - Google Workspace 2-step verification notice (3rd time): genuine Google mail (DKIM + DMARC pass for google.com); the odd "google.com / 2017" text sits only in its plain-text part. Real deadline 16 Feb 2028; Erik turns it on himself, not urgent. Further repeats = info.
 - Site check: all 69 sitemap URLs 200 (normal + Googlebot UA), old redirects fine, no Vercel runtime errors in 7 days, yesterday's Service schema fix is live on all pages. Domain registry expiry 2027-01-19, renewal mail says auto-renew on 12 Jan.
 - No code change. Validation to request: none.
+
+## 2026-12-31
+- Data: Erik's Chrome not reachable → no Search Console numbers today (no clicks/impressions, no Generative AI report). Worked from the repo. First morning run since 11-26 (runs were paused); outreach runs on the Mac mini are separate.
+- Task (backlog #1, wording pass, EN only, URLs kept): home title → "AI Agents & AI Automation for Business | DigiDog", H1 "AI agents & AI automation for your business.", hero names the tools (Claude, OpenAI, n8n, Make) and the work (CRM, email, bookings, databases, dashboards). /services/ai-integration title → "AI Integration Services: AI Agents & AI Automation | DigiDog" (60 chars), meta 151 chars with Claude, OpenAI, n8n, Make, HubSpot, MCP; H1 + badge + hero text + Service schema + keywords updated. RAG left out (no real case yet). DE pages unchanged.
+- Checks: build ok; iPhone 13 — no horizontal overflow on both pages.
+- Links: https://digidog.org/ · https://digidog.org/services/ai-integration
+- Open: request indexing for both URLs when Chrome is on (not done today). Compare CTR of both pages in GSC after ~14 days (from 2027-01-14). Next rotation: LinkedIn day (last drafts 11-26), then backlog #2 (Claude/ChatGPT rollout for teams).
