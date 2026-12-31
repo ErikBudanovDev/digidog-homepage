@@ -87,3 +87,62 @@ Hallo [Name], ich habe [konkreter Beitrag/News zu Firma] gelesen. Wir verbinden 
 
 5. **US · Founder / VP Ops, service business scaling past spreadsheets**
 Hi [Name], noticed [Company] [specific fact, e.g. opened a new location / is hiring ops staff]. We build AI agents that work inside a company's own systems: CRM, database, dashboards. One answers "how many bookings last 10 days" in seconds for a client. What report eats most of your team's week?
+
+---
+
+## 2026-12-31 · Post 2 — Our own company on AI agents ($1,200 → $210)
+
+Goal: owners and ops leads of mid-size companies (US/UK first, DACH variant below) who pay for many tools and want agents that do real work. Source: https://digidog.org/blog/replace-saas-with-ai-vps
+Best time: Tue–Thu, 8–9 AM in the reader's time zone (first slot: Tue 2027-01-05).
+Connection notes: none this time. Erik has no LinkedIn Premium, so requests go without a note (feedback 2026-12-02); the first message after acceptance is written by the outreach team.
+
+**Hook options**
+1. We cancelled our CRM, our lead tool and most of our project tool. The AI didn't miss them.
+2. $1,200 a month in software. Now $210. The money wasn't the interesting part.
+3. The morning Claude created a client that already existed.
+
+**Post (EN, hook 1)**
+
+We cancelled our CRM, our lead tool and most of our project tool.
+The AI didn't miss them.
+
+I run two companies: DigiDog and a tour operator in several European cities.
+Pipedrive, Apollo, Asana, Make and a few dashboards cost us $800–1,200 a month.
+
+Today: Claude ($200) and one server ($10).
+On it: our own CRM with 35 API endpoints, the lead pipeline, email, reports from Google Ads and GA4. Claude works with all of it through MCP.
+
+It was not smooth.
+→ Claude once created a client that already existed. We lost a morning to duplicates.
+→ We rebuilt the CRM data model after three weeks in production.
+→ Two weeks before our emails stopped landing in spam.
+
+What fixed most of it: build tools for the AI, not for people.
+No dashboards, no 40 settings. Clear inputs, short answers, small steps that chain.
+
+And one rule we kept: the agent prepares, a person approves anything that goes to a client or touches money.
+
+Most teams use 15% of each tool they pay for. Which one would you switch off first?
+
+#AIagents #ClaudeAI #MCP #AIautomation #Operations
+
+**First comment**
+Full write-up with the stack, the costs and what broke: https://digidog.org/blog/replace-saas-with-ai-vps
+
+**DE variant (DACH network, optional)**
+
+Wir haben unser CRM, unser Lead-Tool und den größten Teil unseres Projekt-Tools gekündigt.
+Der KI haben sie nicht gefehlt.
+
+Vorher: Pipedrive, Apollo, Asana, Make und ein paar Dashboards, 800–1.200 $ im Monat.
+Heute: Claude (200 $) und ein Server (10 $). Darauf laufen unser eigenes CRM, die Lead-Pipeline, E-Mail und Berichte aus Google Ads und GA4, über MCP mit Claude verbunden.
+
+Leicht war es nicht: Claude hat einmal einen Kunden doppelt angelegt, und das Datenmodell des CRM haben wir nach drei Wochen neu gebaut.
+
+Was geholfen hat: Werkzeuge für die KI bauen, nicht für Menschen. Und eine feste Regel: Der Agent bereitet vor, ein Mensch gibt frei, was zum Kunden geht oder Geld betrifft.
+
+Welches Tool würden Sie als Erstes abschalten?
+
+Link im ersten Kommentar: https://digidog.org/blog/replace-saas-with-ai-vps
+
+#KI #KIAgenten #Mittelstand #Automatisierung #Claude
