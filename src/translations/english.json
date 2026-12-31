@@ -1,15 +1,15 @@
 {
   "seo": {
     "home": {
-      "title": "DigiDog – AI Agents & Claude for Your Business",
-      "description": "AI integration by Erik Budanov: Claude, AI agents and MCP connected to your CRM, bookings, email and analytics. Real client cases. Free 45-minute walk-through.",
-      "ogTitle": "DigiDog – AI Agents & Claude for Your Business",
-      "ogDescription": "Claude and AI agents connected to the tools your business already uses. Real client cases, Top Rated Plus on Upwork."
+      "title": "AI Agents & AI Automation for Business | DigiDog",
+      "description": "AI agents and AI automation for business: Claude, OpenAI, n8n, Make and MCP connected to your CRM, email, bookings and data. Real cases. Free walk-through.",
+      "ogTitle": "AI Agents & AI Automation for Business | DigiDog",
+      "ogDescription": "AI agents that work like employees: Claude, OpenAI, n8n or Make connected to the tools your business already uses. Real client cases, Top Rated Plus on Upwork."
     },
     "aiIntegration": {
-      "title": "AI Integration Services & Claude Consulting for Business",
-      "description": "AI integration services and AI consulting: Claude, AI agents and MCP connected to your CRM, email, bookings and analytics. Real client cases in Europe, the UK and the US. Free AI process walk-through.",
-      "ogTitle": "AI Integration Services & Claude Consulting | DigiDog",
+      "title": "AI Integration Services: AI Agents & AI Automation",
+      "description": "AI agents and AI automation: Claude, OpenAI, n8n, Make, HubSpot and MCP connected to your CRM, email, bookings and data. Real cases. Free walk-through.",
+      "ogTitle": "AI Agents & AI Automation Services | DigiDog",
       "ogDescription": "Claude, AI agents and MCP connected to the tools your business already uses. Real client cases. Free 45-minute AI process walk-through."
     },
     "aiSolutions": {
@@ -60,9 +60,9 @@
     }
   },
   "hero": {
-    "title1": "AI agents for your business,",
-    "title2": "built on Claude.",
-    "description": "I’m Erik Budanov, founder of DigiDog. I connect Claude and AI agents to the tools you already use, like your CRM, bookings, email and analytics, so your team asks for answers instead of searching for them. Real projects, from tour operators to dental clinics.",
+    "title1": "AI agents & AI automation",
+    "title2": "for your business.",
+    "description": "I’m Erik Budanov, founder of DigiDog. I build AI agents that work like employees: connected to your CRM, email, bookings, databases and dashboards, on Claude, OpenAI, n8n or Make. Real projects, from tour operators to dental clinics.",
     "cta": "Book a free AI walk-through"
   },
   "nav": {

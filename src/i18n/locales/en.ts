@@ -396,17 +396,17 @@ export const en: DeepStringify<typeof de> = {
   /* ── AI Integration page ── */
   aiIntegration: {
     /* SEO */
-    seoTitle: "AI Integration & Workflow Automation",
+    seoTitle: "AI Integration Services: AI Agents & AI Automation",
     seoDescription:
       "We integrate your operations, data, and workflows into AI. Access reports, automate tasks, manage operations, and make decisions through natural conversation with Claude or GPT.",
 
     /* Hero */
-    heroBadge: "AI integration services & Claude consulting",
-    heroTitle1: "AI agents",
+    heroBadge: "AI agents & AI automation · Claude consulting",
+    heroTitle1: "AI agents & AI automation",
     heroTitle2: "for your business",
     heroTitle3: "with",
     heroDescription:
-      "AI integration that connects your operations, data and tools to",
+      "AI integration and AI automation that connect your CRM (like HubSpot), email, databases and tools, through n8n, Make or MCP, to",
     heroDescHighlight: "Claude, ChatGPT, Grok or a local model",
     heroDescEnd:
       ". Your agents answer customers, keep you visible and build your reports, and you ask them anything in plain language.",
