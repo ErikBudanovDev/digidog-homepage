@@ -49,3 +49,8 @@ One entry per morning run: date, data seen, task done, links. Read the last entr
 - Checks: build ok; iPhone 13 — no horizontal overflow on both pages.
 - Links: https://digidog.org/ · https://digidog.org/services/ai-integration
 - Open: request indexing for both URLs when Chrome is on (not done today). Compare CTR of both pages in GSC after ~14 days (from 2027-01-14). Next rotation: LinkedIn day (last drafts 11-26), then backlog #2 (Claude/ChatGPT rollout for teams).
+
+## 2026-12-31 (second run, Erik asked "do it again")
+- Data: Chrome still not reachable → no Search Console numbers, no indexing requests (home and /services/ai-integration still to request).
+- Task (d, LinkedIn): 1 post drafted (EN + DE, 3 hooks, first-comment link) on our own AI-operated stack ($1,200 → $210/month, 35-endpoint CRM, what broke) → marketing/agent/linkedin-drafts.md. No connection notes: no Premium, requests go without a note (feedback 2026-12-02). Draft only, nothing posted.
+- Next run: request indexing for / and /services/ai-integration if Chrome is on; then backlog #2 (Claude/ChatGPT rollout for teams).
